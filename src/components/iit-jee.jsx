@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 const programs = [
@@ -16,23 +17,25 @@ const programs = [
     link: "/jee-advanced",
   },
 ];
+
 const subjects = [
   {
     name: "Physics",
     image:
       "https://media.istockphoto.com/id/936903524/vector/blackboard-inscribed-with-scientific-formulas-and-calculations-in-physics-and-mathematics-can.jpg?s=612x612&w=0&k=20&c=sRLsJbHUVOYvZ_M16hti4fF9NM0RysfjAPUQrCJ8o4U=",
+    link: "/physics",
   },
-
   {
     name: "Chemistry",
     image:
       "https://img.magnific.com/free-vector/chalkboard-background-with-chemistry-information_23-2148159091.jpg?semt=ais_hybrid&w=740&q=80",
+    link: "/chemistry",
   },
-
   {
     name: "Maths",
     image:
       "https://media.istockphoto.com/id/2201804138/photo/algebra-mathematic-formula-written-on-chalkboard.jpg?s=612x612&w=0&k=20&c=ciYNt3I3UuzeMwfvGo0qf-Ggmfgb8C4EytgU3LKsUpI=",
+    link: "/maths",
   },
 ];
 
@@ -40,55 +43,57 @@ export default function JeePage() {
   return (
     <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
 
-       {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
 
       {/* HERO */}
-      <section className="max-w-7xl mt-30 mx-auto px-5 md:px-10 py-16 md:py-14">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
-          {/* LEFT: TEXT */}
-          <div>
-            <p className="text-[#F58220] font-semibold text-sm tracking-wider">
-              IIT-JEE PREPARATION
-            </p>
+      <Link
+        to="/iit-jee"
+        className="block"
+      >
+        <section className="max-w-7xl mt-20 md:mt-24 mx-auto px-5 md:px-10 py-16 md:py-14 cursor-pointer">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
 
-            <h1 className="text-4xl md:text-6xl font-bold text-[#073B70] leading-tight mt-5">
-              Dream. Prepare.
-              <span className="text-[#F58220]"> Achieve.</span>
-            </h1>
+            {/* LEFT: TEXT */}
+            <div>
+              <p className="text-[#F58220] font-semibold text-sm tracking-wider">
+                IIT-JEE PREPARATION
+              </p>
 
-            <p className="text-slate-500 mt-6 text-base md:text-lg leading-relaxed">
-              Expert guidance. Structured preparation. Your journey towards
-              success starts here.
-            </p>
+              <h1 className="text-4xl md:text-6xl font-bold text-[#073B70] leading-tight mt-5">
+                Dream. Prepare.
+                <span className="text-[#F58220]"> Achieve.</span>
+              </h1>
 
-            <Link
-              to="/iit-jee"
-              className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3.5 rounded-md text-sm font-semibold hover:bg-[#F58220] transition"
-            >
-              Explore Programs
-            </Link>
+              <p className="text-slate-500 mt-6 text-base md:text-lg leading-relaxed">
+                Expert guidance. Structured preparation. Your journey towards
+                success starts here.
+              </p>
+
+              <span className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3.5 rounded-md text-sm font-semibold hover:bg-[#F58220] transition">
+                Explore Programs
+              </span>
+            </div>
+
+            {/* RIGHT: REAL CLASSROOM IMAGE */}
+            <div>
+              <img
+                src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
+                alt="Vidyadoot classroom"
+                className="w-full h-[280px] md:h-[400px] object-cover rounded-xl shadow-md"
+              />
+            </div>
+
           </div>
-
-          {/* RIGHT: REAL CLASSROOM IMAGE */}
-          <div>
-            <img
-              src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
-              alt="Vidyadoot classroom"
-              className="w-full h-[280px] md:h-[400px] object-cover rounded-xl shadow-md"
-            />
-          </div>
-        </div>
-      </section>
+        </section>
+      </Link>
 
       {/* PROGRAMS */}
       <section id="programs" className="bg-white py-16 md:py-16">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
+
           <div className="mb-10">
-            <p className="text-[#F58220] text-sm font-semibold">OUR PROGRAMS</p>
+            <p className="text-[#F58220] text-sm font-semibold">
+              OUR PROGRAMS
+            </p>
 
             <h2 className="text-3xl font-bold text-[#073B70] mt-2">
               Choose your preparation
@@ -124,13 +129,17 @@ export default function JeePage() {
               </Link>
             ))}
           </div>
+
         </div>
       </section>
 
       {/* SUBJECTS */}
       <section id="subjects" className="py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
-          <p className="text-[#F58220] text-sm font-semibold">THE CURRICULUM</p>
+
+          <p className="text-[#F58220] text-sm font-semibold">
+            THE CURRICULUM
+          </p>
 
           <h2 className="text-3xl font-bold text-[#073B70] mt-2 mb-8">
             Subjects covered
@@ -138,10 +147,12 @@ export default function JeePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {subjects.map((subject) => (
-              <div
+              <Link
+                to={subject.link}
                 key={subject.name}
-                className="group relative h-64 md:h-80 overflow-hidden rounded-xl cursor-pointer"
+                className="group relative block h-64 md:h-80 overflow-hidden rounded-xl cursor-pointer"
               >
+
                 {/* IMAGE */}
                 <img
                   src={subject.image}
@@ -160,11 +171,14 @@ export default function JeePage() {
 
                   <div className="w-10 h-1 bg-[#F58220] mt-3 rounded-full" />
                 </div>
-              </div>
+
+              </Link>
             ))}
           </div>
+
         </div>
       </section>
+
     </main>
   );
 }

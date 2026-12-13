@@ -81,11 +81,6 @@ const features = [
 export default function Neet() {
   return (
     <section>
-        {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
     
     <div className="mt-15">
       <ExamPreparationPage
@@ -95,7 +90,7 @@ export default function Neet() {
         overview="Our NEET preparation program focuses on building strong conceptual understanding across all four subject areas. With NCERT-oriented teaching, systematic revision, question-solving practice and regular assessments, students develop the knowledge and confidence required for medical entrance examinations."
         subjects={subjects}
         features={features}
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_1N4hy0INBrWTVjj8fgTKCPIWL6GwCE1shuMC39XWb9KB3HhGhA1NmJH&s=10"
+        imageLabel="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_1N4hy0INBrWTVjj8fgTKCPIWL6GwCE1shuMC39XWb9KB3HhGhA1NmJH&s=10"
       />
 
       {/* ENQUIRY SECTION */}

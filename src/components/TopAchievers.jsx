@@ -104,9 +104,6 @@ const TopAchievers = () => {
   return (
     <section className="relative mb-12 sm:mb-16 lg:mb-20 overflow-hidden bg-[#f4f7fd] px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
 
-      {/* Background Decorations */}
-      <div className="pointer-events-none absolute -left-32 top-40 h-64 w-64 rounded-full bg-blue-100/50 blur-3xl sm:h-72 sm:w-72" />
-
       <div className="pointer-events-none absolute -right-32 bottom-20 h-64 w-64 rounded-full bg-orange-100/50 blur-3xl sm:h-72 sm:w-72" />
 
       <div className="relative mx-auto max-w-[1450px]">

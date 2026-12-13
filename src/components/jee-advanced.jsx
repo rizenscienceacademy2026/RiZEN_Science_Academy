@@ -56,12 +56,6 @@ export default function JeeAdvanced() {
     <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
       {/* HERO */}
       <section className="bg-white py-16 md:py-20">
-
-        {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
         <div className="max-w-7xl mt-20 mx-auto px-5 md:px-10">
           <p className="text-[#F58220] font-semibold text-sm tracking-wider">
             IIT ENTRANCE EXAMINATION

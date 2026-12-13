@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from "react";
 import {
   Menu,
@@ -56,17 +57,16 @@ function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500
-
       ${
         scrolled
-          ? "bg-[#071B35] lg:bg-[#071B35]/75 lg:backdrop-blur-2xl shadow-xl border-b border-[#D9A52B]/30"
-          : "bg-[#071B35] lg:bg-[#071B35]/30 lg:backdrop-blur-xl border-b border-white/10"
+          ? "bg-[#071B35] lg:bg-[#071B35]/50 lg:backdrop-blur-2xl shadow-xl border-b border-[#D9A52B]/90"
+          : "bg-[#071B35] border-b border-white/10"
       }`}
     >
-      <nav className="relative mx-auto max-w-7xl px-4 sm:px-6 md:px-10 lg:px-14">
+      <nav className="relative mx-auto max-w-[1440px] px-5 sm:px-8 md:px-10 lg:px-14 xl:px-16">
 
         {/* MAIN NAVBAR */}
-        <div className="flex h-20 items-center justify-between md:h-24">
+        <div className="flex h-16 items-center justify-between md:h-20">
 
           {/* LOGO */}
           <Link
@@ -82,19 +82,23 @@ function Navbar() {
               />
             </div>
 
-            <div className="hidden min-[400px]:block">
+            <div className="block">
               <h2 className="text-base font-bold tracking-wide text-white sm:text-lg md:text-xl">
-                RIZEN
+                RiZEN
               </h2>
 
               <p className="text-[8px] font-semibold tracking-[2px] text-[#D9A52B] sm:text-[9px] md:text-[10px] md:tracking-[3px]">
                 SCIENCE ACADEMY
               </p>
+
+              <p className="text-[7px] font-semibold tracking-wide text-white/80 sm:text-[8px] md:text-[9px]">
+                IIT-JEE | NEET | MHTCET
+              </p>
             </div>
           </Link>
 
           {/* DESKTOP NAVIGATION */}
-          <div className="hidden items-center gap-6 lg:flex xl:gap-8">
+          <div className="hidden items-center gap-7 lg:flex xl:gap-9">
 
             {navLinks.map((link) => {
               const active = isActive(link.href);
@@ -164,7 +168,7 @@ function Navbar() {
               : "invisible max-h-0 opacity-0"
           }`}
         >
-          <div className="flex flex-col gap-1 px-4 pb-6 pt-4 sm:px-6">
+          <div className="flex flex-col gap-1 px-5 pb-6 pt-4 sm:px-8">
 
             {/* MOBILE LINKS */}
             {navLinks.map((link) => {

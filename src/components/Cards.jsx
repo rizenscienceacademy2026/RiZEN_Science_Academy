@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 
 const courses = [
@@ -61,9 +62,10 @@ export default function Cards() {
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:gap-7">
 
         {courses.map((course) => (
-          <article
+          <Link
+            to={course.link}
             key={course.id}
-            className="group relative h-[230px] cursor-pointer overflow-hidden rounded-2xl bg-[#102A4C] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-[260px] md:h-[290px] lg:h-[310px]"
+            className="group relative block h-[230px] cursor-pointer overflow-hidden rounded-2xl bg-[#102A4C] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-[260px] md:h-[290px] lg:h-[310px]"
           >
 
             {/* Background Image */}
@@ -126,19 +128,15 @@ export default function Cards() {
                   ))}
                 </div>
 
-                <Link
-                  to={course.link}
-                  onClick={(e) => e.stopPropagation()}
-                  className="mt-4 inline-flex items-center gap-3 rounded-lg bg-blue-600 px-4 py-2.5 text-xs font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#102A4C] sm:mt-5 sm:px-5 sm:text-sm"
-                >
+                <span className="mt-4 inline-flex items-center gap-3 rounded-lg bg-blue-600 px-4 py-2.5 text-xs font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#102A4C] sm:mt-5 sm:px-5 sm:text-sm">
                   Explore Course
                   <span>↗</span>
-                </Link>
+                </span>
 
               </div>
             </div>
 
-          </article>
+          </Link>
         ))}
 
       </div>
@@ -149,7 +147,7 @@ export default function Cards() {
         <p className="text-base leading-relaxed text-blue-950 sm:text-lg md:text-xl">
           Empowering young minds through the power of science, innovation,
           and discovery.</p>
-        <p className="text-base leading-relaxed text-blue-950 sm:text-lg md:text-xl">  
+        <p className="text-base leading-relaxed text-blue-950 sm:text-lg md:text-xl">
           <span className="font-bold text-blue-800">
             {" "}At Rizen Science Academy,
           </span>

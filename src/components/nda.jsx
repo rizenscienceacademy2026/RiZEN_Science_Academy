@@ -71,11 +71,6 @@ const features = [
 export default function Nda() {
   return (
     <div>
-        {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
     <div className=" mt-15">
       <ExamPreparationPage
         exam="NDA"
@@ -84,7 +79,7 @@ export default function Nda() {
         overview="Our NDA preparation program is designed to strengthen mathematical ability, English communication and general awareness. Students receive structured guidance across the Mathematics and General Ability Test syllabus, with regular practice and examination-oriented assessments."
         subjects={subjects}
         features={features}
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaXhg0JwJvqlmZbe5jZaCEJN1XjZn-0k33ZVk_Oovmmw&s=10"
+        imageLabel="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaXhg0JwJvqlmZbe5jZaCEJN1XjZn-0k33ZVk_Oovmmw&s=10"
       />
 
       {/* ENQUIRY SECTION */}

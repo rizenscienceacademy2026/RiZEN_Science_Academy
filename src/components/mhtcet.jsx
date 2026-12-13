@@ -84,11 +84,6 @@ const features = [
 export default function MhtCet() {
   return (
     <div>
-        {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
     
       <div className="mt-15">
       <ExamPreparationPage
@@ -98,7 +93,7 @@ export default function MhtCet() {
         overview="Our MHT-CET preparation program focuses on the Maharashtra State Board syllabus and the examination pattern. Students strengthen their understanding of Physics, Chemistry, Mathematics or Biology through systematic teaching, targeted practice, regular assessments and mock examinations."
         subjects={subjects}
         features={features}
-        src="https://images.careerindia.com/img/2022/04/mht-1611563405-1650630681.jpg"
+        imageLabel="https://images.careerindia.com/img/2022/04/mht-1611563405-1650630681.jpg"
       />
 
       {/* ENQUIRY SECTION AT THE END */}

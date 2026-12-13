@@ -56,12 +56,6 @@ export default function JeeMain() {
   return (
     <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
 
-      {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
-
       {/* HERO */}
       <section className="bg-white py-16 md:py-20">
 

@@ -106,12 +106,6 @@ function EnquiryNow() {
             className="relative isolate min-h-screen overflow-hidden bg-slate-50 px-4 pt-32 pb-12 sm:px-6 sm:pt-36 sm:pb-16 lg:px-8"
         >
 
-            {/* Background Behind Existing Navbar */}
-            <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-x-0 top-0 h-28 bg-[#041226]"
-            />
-
             {/* Enquiry Container */}
             <div className="relative z-10 mx-auto max-w-4xl">
 
