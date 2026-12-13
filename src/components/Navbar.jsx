@@ -12,10 +12,13 @@ function Navbar() {
 
   const location = useLocation();
 
+  // Scroll Effect
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
     };
+
+    handleScroll();
 
     window.addEventListener("scroll", handleScroll);
 
@@ -24,10 +27,19 @@ function Navbar() {
     };
   }, []);
 
-  // Close mobile menu when route changes
+  // Close menu when route changes
   useEffect(() => {
     setMobileOpen(false);
   }, [location.pathname]);
+
+  // Prevent background scrolling when mobile menu is open
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
 
   const navLinks = [
     { name: "Home", href: "/" },
@@ -36,65 +48,71 @@ function Navbar() {
     { name: "Contact Us", href: "/contact" },
   ];
 
+  const isActive = (href) => {
+    return location.pathname === href ||
+      (href !== "/" && location.pathname.startsWith(href + "/"));
+  };
+
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 w-full z-[100] transition-all duration-300 ${
         scrolled
-          ? "bg-[#071B35]/15 backdrop-blur-xl shadow-xl shadow-black/20 border-b border-[#D9A52B]/40"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-[#071B35]/95 backdrop-blur-xl shadow-xl border-b border-[#D9A52B]/30"
+          : "bg-[#071B35] shadow-md"
       }`}
     >
-      <nav className="max-w-7xl mx-auto px-5 md:px-10 lg:px-14">
+      <nav className="relative mx-auto max-w-7xl px-4 sm:px-6 md:px-10 lg:px-14">
 
-        <div className="flex items-center justify-between h-20 md:h-24">
+        {/* MAIN NAVBAR */}
+        <div className="flex h-20 items-center justify-between md:h-24">
 
           {/* LOGO */}
           <Link
             to="/"
             onClick={() => setMobileOpen(false)}
-            className="flex items-center gap-3 shrink-0"
+            className="flex shrink-0 items-center gap-2 sm:gap-3"
           >
-            <div className="w-14 h-14 md:w-[68px] md:h-[68px] rounded-full bg-white p-0.5 shadow-lg overflow-hidden">
+            <div className="h-12 w-12 overflow-hidden rounded-full bg-white p-0.5 shadow-lg sm:h-14 sm:w-14 md:h-[68px] md:w-[68px]">
               <img
                 src="/logo.png"
                 alt="Rizen Science Academy"
-                className="w-full h-full object-contain rounded-full"
+                className="h-full w-full rounded-full object-contain"
               />
             </div>
 
-            <div className="hidden sm:block">
-              <h2 className="text-lg md:text-xl font-bold tracking-wide text-white">
+            <div className="hidden min-[400px]:block">
+              <h2 className="text-base font-bold tracking-wide text-white sm:text-lg md:text-xl">
                 RIZEN
               </h2>
 
-              <p className="text-[9px] md:text-[10px] tracking-[3px] font-semibold text-[#D9A52B]">
+              <p className="text-[8px] font-semibold tracking-[2px] text-[#D9A52B] sm:text-[9px] md:text-[10px] md:tracking-[3px]">
                 SCIENCE ACADEMY
               </p>
             </div>
           </Link>
 
           {/* DESKTOP NAVIGATION */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden items-center gap-6 lg:flex xl:gap-8">
 
             {navLinks.map((link) => {
-              const isActive = location.pathname === link.href;
+              const active = isActive(link.href);
 
               return (
                 <Link
                   key={link.name}
                   to={link.href}
-                  className={`relative group text-base xl:text-lg font-medium transition-colors duration-300 py-3 ${
-                    isActive
+                  className={`group relative py-3 text-base font-medium transition-colors duration-300 xl:text-lg ${
+                    active
                       ? "text-[#E5B744]"
                       : "text-white/90 hover:text-[#E5B744]"
                   }`}
                 >
                   {link.name}
 
-                  {/* Hover Underline */}
+                  {/* Active Underline */}
                   <span
                     className={`absolute bottom-0 left-0 h-[2px] bg-[#D9A52B] transition-all duration-300 ${
-                      isActive
+                      active
                         ? "w-full"
                         : "w-0 group-hover:w-full"
                     }`}
@@ -105,11 +123,11 @@ function Navbar() {
 
           </div>
 
-          {/* ADMISSION BUTTON */}
+          {/* DESKTOP ADMISSION BUTTON */}
           <div className="hidden lg:block">
             <Link
               to="/enquirynow"
-              className="group inline-flex items-center gap-3 px-6 py-3 bg-[#D9A52B] hover:bg-[#EBC45D] text-[#071B35] font-bold text-sm rounded-sm transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-[#D9A52B]/10"
+              className="group inline-flex items-center gap-3 rounded-sm bg-[#D9A52B] px-5 py-3 text-sm font-bold text-[#071B35] shadow-lg shadow-[#D9A52B]/10 transition-all duration-300 hover:-translate-y-1 hover:bg-[#EBC45D] xl:px-6"
             >
               Admissions Open
 
@@ -123,7 +141,7 @@ function Navbar() {
           {/* MOBILE MENU BUTTON */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden text-white p-2 hover:text-[#D9A52B] transition"
+            className="relative z-[110] rounded-lg p-2 text-white transition hover:bg-white/10 hover:text-[#D9A52B] lg:hidden"
             aria-label="Toggle navigation"
             aria-expanded={mobileOpen}
           >
@@ -138,26 +156,28 @@ function Navbar() {
 
         {/* MOBILE NAVIGATION */}
         <div
-          className={`lg:hidden overflow-hidden transition-all duration-500 ${
+          className={`absolute left-0 top-full w-full overflow-hidden border-t border-white/10 bg-[#071B35] shadow-2xl transition-all duration-500 ease-in-out lg:hidden ${
             mobileOpen
-              ? "max-h-[500px] opacity-100 pb-6"
-              : "max-h-0 opacity-0"
+              ? "visible max-h-[500px] opacity-100"
+              : "invisible max-h-0 opacity-0"
           }`}
         >
-          <div className="flex flex-col gap-1 border-t border-white/10 pt-4">
 
+          <div className="flex flex-col gap-1 px-4 pb-6 pt-4 sm:px-6">
+
+            {/* Mobile Links */}
             {navLinks.map((link) => {
-              const isActive = location.pathname === link.href;
+              const active = isActive(link.href);
 
               return (
                 <Link
                   key={link.name}
                   to={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`px-4 py-3 text-sm font-medium transition-all duration-300 ${
-                    isActive
-                      ? "text-[#D9A52B] bg-white/5"
-                      : "text-white/90 hover:text-[#D9A52B] hover:bg-white/5"
+                  className={`rounded-lg px-4 py-3 text-sm font-medium transition-all duration-300 sm:text-base ${
+                    active
+                      ? "bg-white/10 text-[#D9A52B]"
+                      : "text-white/90 hover:bg-white/5 hover:text-[#D9A52B]"
                   }`}
                 >
                   {link.name}
@@ -165,16 +185,19 @@ function Navbar() {
               );
             })}
 
+            {/* Mobile Admission Button */}
             <Link
-              to="/contact"
+              to="/enquirynow"
               onClick={() => setMobileOpen(false)}
-              className="mt-3 mx-4 flex items-center justify-center gap-2 bg-[#D9A52B] text-[#071B35] py-3 font-bold text-sm hover:bg-[#EBC45D] transition"
+              className="mt-3 flex items-center justify-center gap-3 rounded-sm bg-[#D9A52B] px-5 py-3.5 text-sm font-bold text-[#071B35] transition-all duration-300 hover:bg-[#EBC45D]"
             >
               Admissions Open
+
               <ArrowRight size={17} />
             </Link>
 
           </div>
+
         </div>
 
       </nav>
