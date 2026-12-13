@@ -22,9 +22,7 @@ function Navbar() {
 
     window.addEventListener("scroll", handleScroll);
 
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   // Close menu when route changes
@@ -32,7 +30,7 @@ function Navbar() {
     setMobileOpen(false);
   }, [location.pathname]);
 
-  // Prevent background scrolling when mobile menu is open
+  // Prevent background scrolling on mobile menu
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
 
@@ -49,16 +47,20 @@ function Navbar() {
   ];
 
   const isActive = (href) => {
-    return location.pathname === href ||
-      (href !== "/" && location.pathname.startsWith(href + "/"));
+    return (
+      location.pathname === href ||
+      (href !== "/" && location.pathname.startsWith(href + "/"))
+    );
   };
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-[100] transition-all duration-300 ${
+      className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500
+
+      ${
         scrolled
-          ? "bg-[#071B35]/95 backdrop-blur-xl shadow-xl border-b border-[#D9A52B]/30"
-          : "bg-[#071B35] shadow-md"
+          ? "bg-[#071B35] lg:bg-[#071B35]/75 lg:backdrop-blur-2xl shadow-xl border-b border-[#D9A52B]/30"
+          : "bg-[#071B35] lg:bg-[#071B35]/30 lg:backdrop-blur-xl border-b border-white/10"
       }`}
     >
       <nav className="relative mx-auto max-w-7xl px-4 sm:px-6 md:px-10 lg:px-14">
@@ -162,10 +164,9 @@ function Navbar() {
               : "invisible max-h-0 opacity-0"
           }`}
         >
-
           <div className="flex flex-col gap-1 px-4 pb-6 pt-4 sm:px-6">
 
-            {/* Mobile Links */}
+            {/* MOBILE LINKS */}
             {navLinks.map((link) => {
               const active = isActive(link.href);
 
@@ -185,7 +186,7 @@ function Navbar() {
               );
             })}
 
-            {/* Mobile Admission Button */}
+            {/* MOBILE ADMISSION BUTTON */}
             <Link
               to="/enquirynow"
               onClick={() => setMobileOpen(false)}
@@ -197,7 +198,6 @@ function Navbar() {
             </Link>
 
           </div>
-
         </div>
 
       </nav>
