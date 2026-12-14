@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 const programs = [
@@ -42,16 +41,10 @@ const subjects = [
 export default function JeePage() {
   return (
     <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
-
-
       {/* HERO */}
-      <Link
-        to="/iit-jee"
-        className="block"
-      >
+      <Link to="/iit-jee" className="block">
         <section className="max-w-7xl mt-20 md:mt-24 mx-auto px-5 md:px-10 py-16 md:py-14 cursor-pointer">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
-
             {/* LEFT: TEXT */}
             <div>
               <p className="text-[#F58220] font-semibold text-sm tracking-wider">
@@ -68,9 +61,12 @@ export default function JeePage() {
                 success starts here.
               </p>
 
-              <span className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3.5 rounded-md text-sm font-semibold hover:bg-[#F58220] transition">
-                Explore Programs
-              </span>
+              <Link
+                to="/"
+                className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3 rounded-md font-semibold text-sm hover:bg-[#F58220] transition"
+              >
+                ← Back to Programs
+              </Link>
             </div>
 
             {/* RIGHT: REAL CLASSROOM IMAGE */}
@@ -81,7 +77,6 @@ export default function JeePage() {
                 className="w-full h-[280px] md:h-[400px] object-cover rounded-xl shadow-md"
               />
             </div>
-
           </div>
         </section>
       </Link>
@@ -89,11 +84,8 @@ export default function JeePage() {
       {/* PROGRAMS */}
       <section id="programs" className="bg-white py-16 md:py-16">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
-
           <div className="mb-10">
-            <p className="text-[#F58220] text-sm font-semibold">
-              OUR PROGRAMS
-            </p>
+            <p className="text-[#F58220] text-sm font-semibold">OUR PROGRAMS</p>
 
             <h2 className="text-3xl font-bold text-[#073B70] mt-2">
               Choose your preparation
@@ -129,17 +121,13 @@ export default function JeePage() {
               </Link>
             ))}
           </div>
-
         </div>
       </section>
 
       {/* SUBJECTS */}
       <section id="subjects" className="py-16 md:py-20">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
-
-          <p className="text-[#F58220] text-sm font-semibold">
-            THE CURRICULUM
-          </p>
+          <p className="text-[#F58220] text-sm font-semibold">THE CURRICULUM</p>
 
           <h2 className="text-3xl font-bold text-[#073B70] mt-2 mb-8">
             Subjects covered
@@ -152,7 +140,6 @@ export default function JeePage() {
                 key={subject.name}
                 className="group relative block h-64 md:h-80 overflow-hidden rounded-xl cursor-pointer"
               >
-
                 {/* IMAGE */}
                 <img
                   src={subject.image}
@@ -171,14 +158,11 @@ export default function JeePage() {
 
                   <div className="w-10 h-1 bg-[#F58220] mt-3 rounded-full" />
                 </div>
-
               </Link>
             ))}
           </div>
-
         </div>
       </section>
-
     </main>
   );
 }
