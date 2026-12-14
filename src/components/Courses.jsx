@@ -65,7 +65,7 @@ export default function Courses() {
           <Link
             to={course.link}
             key={course.id}
-            className="group relative block h-[230px] cursor-pointer overflow-hidden rounded-2xl bg-[#102A4C] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-[260px] md:h-[290px] lg:h-[310px]"
+            className="group relative block h-57.5 cursor-pointer overflow-hidden rounded-2xl bg-[#102A4C] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-65 md:h-72.5 lg:h-77.5"
           >
 
             {/* Background Image */}
@@ -77,7 +77,7 @@ export default function Courses() {
             />
 
             {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#102A4C] via-[#102A4C]/20 to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-[#102A4C] via-[#102A4C]/20 to-transparent" />
 
             {/* Default Content */}
             <div className="absolute inset-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">

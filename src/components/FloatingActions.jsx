@@ -5,7 +5,7 @@ import { ACADEMY_INFO } from "../data/academyInfo";
 
 export default function FloatingActions() {
   return (
-    <div className="fixed bottom-5 right-4 z-[100] flex flex-col items-end gap-3 sm:bottom-7 sm:right-7">
+    <div className="fixed bottom-5 right-4 z-100 flex flex-col items-end gap-3 sm:bottom-7 sm:right-7">
       <a
         href={ACADEMY_INFO.whatsappHref}
         target="_blank"

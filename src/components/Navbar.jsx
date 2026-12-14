@@ -56,14 +56,14 @@ function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-[100] transition-all duration-500
+      className={`fixed top-0 left-0 w-full z-100 transition-all duration-500
       ${
         scrolled
           ? "bg-[#071B35] lg:bg-[#071B35]/50 lg:backdrop-blur-2xl shadow-xl border-b border-[#D9A52B]/90"
           : "bg-[#071B35] border-b border-white/10"
       }`}
     >
-      <nav className="relative mx-auto max-w-[1440px] px-5 sm:px-8 md:px-10 lg:px-14 xl:px-16">
+      <nav className="relative mx-auto max-w-360 px-5 sm:px-8 md:px-10 lg:px-14 xl:px-16">
 
         {/* MAIN NAVBAR */}
         <div className="flex h-16 items-center justify-between md:h-20">
@@ -74,7 +74,7 @@ function Navbar() {
             onClick={() => setMobileOpen(false)}
             className="flex shrink-0 items-center gap-2 sm:gap-3"
           >
-            <div className="h-12 w-12 overflow-hidden rounded-full bg-white p-0.5 shadow-lg sm:h-14 sm:w-14 md:h-[68px] md:w-[68px]">
+            <div className="h-12 w-12 overflow-hidden rounded-full bg-white p-0.5 shadow-lg sm:h-14 sm:w-14 md:h-17 md:w-17">
               <img
                 src="/logo.png"
                 alt="Rizen Science Academy"
@@ -117,7 +117,7 @@ function Navbar() {
 
                   {/* Active Underline */}
                   <span
-                    className={`absolute bottom-0 left-0 h-[2px] bg-[#D9A52B] transition-all duration-300 ${
+                    className={`absolute bottom-0 left-0 h-0.5 bg-[#D9A52B] transition-all duration-300 ${
                       active
                         ? "w-full"
                         : "w-0 group-hover:w-full"
@@ -147,7 +147,7 @@ function Navbar() {
           {/* MOBILE MENU BUTTON */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="relative z-[110] rounded-lg p-2 text-white transition hover:bg-white/10 hover:text-[#D9A52B] lg:hidden"
+            className="relative z-110 rounded-lg p-2 text-white transition hover:bg-white/10 hover:text-[#D9A52B] lg:hidden"
             aria-label="Toggle navigation"
             aria-expanded={mobileOpen}
           >
@@ -164,7 +164,7 @@ function Navbar() {
         <div
           className={`absolute left-0 top-full w-full overflow-hidden border-t border-white/10 bg-[#071B35] shadow-2xl transition-all duration-500 ease-in-out lg:hidden ${
             mobileOpen
-              ? "visible max-h-[500px] opacity-100"
+              ? "visible max-h-125 opacity-100"
               : "invisible max-h-0 opacity-0"
           }`}
         >

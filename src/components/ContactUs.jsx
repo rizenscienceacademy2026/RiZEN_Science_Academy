@@ -201,11 +201,11 @@ function ContactUs() {
           <div className="absolute bottom-0 left-[8%] h-64 w-64 rounded-full bg-[#D9A52B]/10 blur-[100px] animate-pulse" />
 
           {/* Orbital Rings */}
-          <div className="science-orbit science-orbit-one absolute right-[5%] top-1/2 hidden h-[390px] w-[390px] -translate-y-1/2 rounded-full border border-[#0795B5]/25 animate-[spin_35s_linear_infinite] lg:block" />
+          <div className="science-orbit science-orbit-one absolute right-[5%] top-1/2 hidden h-97.5 w-97.5 -translate-y-1/2 rounded-full border border-[#0795B5]/25 animate-[spin_35s_linear_infinite] lg:block" />
 
-          <div className="science-orbit science-orbit-two absolute right-[8%] top-1/2 hidden h-[310px] w-[310px] -translate-y-1/2 rotate-45 rounded-full border border-[#D9A52B]/25 animate-[spin_28s_linear_infinite_reverse] lg:block" />
+          <div className="science-orbit science-orbit-two absolute right-[8%] top-1/2 hidden h-77.5 w-77.5 -translate-y-1/2 rotate-45 rounded-full border border-[#D9A52B]/25 animate-[spin_28s_linear_infinite_reverse] lg:block" />
 
-          <div className="science-orbit science-orbit-three absolute right-[12%] top-1/2 hidden h-[230px] w-[230px] -translate-y-1/2 -rotate-45 rounded-full border border-white/15 animate-[spin_22s_linear_infinite] lg:block" />
+          <div className="science-orbit science-orbit-three absolute right-[12%] top-1/2 hidden h-57.5 w-57.5 -translate-y-1/2 -rotate-45 rounded-full border border-white/15 animate-[spin_22s_linear_infinite] lg:block" />
 
           {/* Floating Particles */}
           <span className="science-particle absolute right-[12%] top-[18%] h-3 w-3 rounded-full bg-[#D9A52B] animate-ping" />
@@ -225,7 +225,7 @@ function ContactUs() {
             Admissions &amp; Career Counseling
           </span>
 
-          <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white mt-10">
+          <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
             Connect With{" "}
             <span className="text-amber-400">
               {ACADEMY_INFO.name}

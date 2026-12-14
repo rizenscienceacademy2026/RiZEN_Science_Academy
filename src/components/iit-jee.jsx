@@ -74,7 +74,7 @@ export default function JeePage() {
               <img
                 src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
                 alt="Vidyadoot classroom"
-                className="w-full h-[280px] md:h-[400px] object-cover rounded-xl shadow-md"
+                className="w-full h-70 md:h-100 object-cover rounded-xl shadow-md"
               />
             </div>
           </div>
@@ -148,7 +148,7 @@ export default function JeePage() {
                 />
 
                 {/* DARK OVERLAY */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent" />
 
                 {/* SUBJECT NAME */}
                 <div className="absolute bottom-0 left-0 p-6">

@@ -157,7 +157,7 @@ function About() {
 
       {/* ================= HERO ================= */}
 
-      <section className="relative flex min-h-[540px] items-center overflow-hidden bg-[#071B35] px-5 py-24 sm:px-8 lg:px-16">
+      <section className="relative flex min-h-135 items-center overflow-hidden bg-[#071B35] px-5 py-24 sm:px-8 lg:px-16">
 
         {/* Background Effects */}
 
@@ -230,7 +230,7 @@ function About() {
               <img
                 src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
                 alt="Students at an educational institution"
-                className="relative h-[300px] w-full rounded-2xl object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03] sm:h-[420px]"
+                className="relative h-75 w-full rounded-2xl object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03] sm:h-105"
               />
 
               <div className="absolute -bottom-6 -left-3 rounded-xl border border-white/10 bg-white p-5 shadow-xl sm:-left-8">
@@ -454,7 +454,7 @@ function About() {
               <img
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-4FK5uWmG_rhmOahd2acgkz_hITdgqrG2ZE6w9bSfwg&s=10"
                 alt="Science education and practical learning"
-                className="relative h-[330px] w-full rounded-2xl object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03] sm:h-[420px]"
+                className="relative h-82.5 w-full rounded-2xl object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03] sm:h-105"
               />
 
             </div>
@@ -497,7 +497,7 @@ function About() {
 
                 <Link
                   to="/courses"
-                  className="group relative block h-[350px] overflow-hidden rounded-2xl bg-[#071B35] shadow-lg transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl"
+                  className="group relative block h-87.5 overflow-hidden rounded-2xl bg-[#071B35] shadow-lg transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl"
                 >
 
                   <img
@@ -506,7 +506,7 @@ function About() {
                     className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#071B35] via-[#071B35]/65 to-[#071B35]/10 transition-all duration-500 group-hover:via-[#071B35]/80" />
+                  <div className="absolute inset-0 bg-linear-to-t from-[#071B35] via-[#071B35]/65 to-[#071B35]/10 transition-all duration-500 group-hover:via-[#071B35]/80" />
 
                   <div className="absolute right-6 top-6 flex h-11 w-11 items-center justify-center rounded-full border border-white/60 text-xl text-white transition-all duration-300 group-hover:rotate-45 group-hover:bg-[#D9A52B] group-hover:text-[#071B35]">
 

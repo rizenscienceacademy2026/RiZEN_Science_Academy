@@ -37,7 +37,7 @@ export default function ExamPreparationPage({
           </div>
 
           {/* RIGHT IMAGE CONTAINER */}
-          <div className="w-full h-64 md:h-[380px] rounded-2xl overflow-hidden shadow-lg bg-[#E5EDF6]">
+          <div className="w-full h-64 md:h-95 rounded-2xl overflow-hidden shadow-lg bg-[#E5EDF6]">
             {imageLabel ? (
               <img
                 src={imageLabel}
