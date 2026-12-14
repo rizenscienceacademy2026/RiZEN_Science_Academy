@@ -39,13 +39,13 @@ const CONTACT_INFO = [
 const SOCIAL_LINKS = [
   {
     label: "Facebook",
-    href: ACADEMY_INFO.social.facebook,
+    href: "https://www.facebook.com/share/1E6xJfPTAk/",
     icon: FaFacebookF,
     hoverClass: "hover:bg-[#1877F2] hover:border-[#1877F2] hover:text-white",
   },
   {
     label: "Instagram",
-    href: ACADEMY_INFO.social.instagram,
+    href: "https://www.instagram.com/rizenscienceacademy?evlk=aGp6ZHdmb2JiZTV2",
     icon: FaInstagram,
     hoverClass:
       "hover:bg-gradient-to-tr hover:from-[#f9ce34] hover:via-[#ee2a7b] hover:to-[#6228d7] hover:border-transparent hover:text-white",
