@@ -82,12 +82,12 @@ export default function Nda() {
         />
 
         {/* ENQUIRY SECTION */}
-        <div className="bg-[#F1F5FA] py-14 px-5 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#17233F] mb-4">
+        <div className="bg-linear-to-r from-[#08172E] via-[#102A4C] to-[#1E3A8A] py-14 px-5 text-center text-white">
+          <h2 className="bg-linear-to-r from-white to-sky-300 bg-clip-text text-3xl md:text-4xl font-bold text-transparent mb-4">
             Ready to Start Your NDA Preparation?
           </h2>
 
-          <p className="text-gray-600 mb-7 max-w-2xl mx-auto">
+          <p className="text-slate-200 mb-7 max-w-2xl mx-auto">
             Get expert guidance and take the next step towards your dream career
             in the Indian Armed Forces with Rizen Science Academy.
           </p>

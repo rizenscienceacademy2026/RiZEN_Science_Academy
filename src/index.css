@@ -2,3 +2,7 @@
 @import "tailwindcss";
 
 /* Global compact layout */
+body {
+  background-color: #e2e8f0;
+  color: #111827;
+}

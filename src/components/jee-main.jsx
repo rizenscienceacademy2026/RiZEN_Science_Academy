@@ -54,28 +54,28 @@ const features = [
 
 export default function JeeMain() {
   return (
-    <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
+    <main className="min-h-screen bg-linear-to-b from-slate-50 via-blue-50/50 to-slate-200 text-[#173653]">
 
       {/* HERO */}
-      <section className="bg-white py-16 md:py-20">
+      <section className="bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] py-16 text-white md:py-20">
 
         <div className="max-w-7xl mx-auto px-5 mt-20 md:px-10">
-          <p className="text-[#F58220] font-semibold text-sm tracking-wider">
+          <p className="text-sky-300 font-semibold text-sm tracking-wider">
             ENGINEERING ENTRANCE EXAMINATION
           </p>
 
-          <h1 className="text-4xl md:text-6xl font-bold text-[#073B70] mt-5">
+          <h1 className="mt-5 bg-linear-to-r from-white via-sky-200 to-cyan-200 bg-clip-text text-4xl font-bold text-transparent md:text-6xl">
             JEE Main Preparation
           </h1>
 
-          <p className="text-slate-500 text-base md:text-lg mt-6 max-w-2xl leading-relaxed">
+          <p className="text-slate-200 text-base md:text-lg mt-6 max-w-2xl leading-relaxed">
             Build strong foundations, master essential concepts and develop the
             speed and accuracy required to excel in JEE Main.
           </p>
 
           <Link
             to="/iit-jee"
-            className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3 rounded-md font-semibold text-sm hover:bg-[#F58220] transition"
+            className="inline-block mt-8 rounded-lg bg-linear-to-r from-sky-500 to-blue-600 px-7 py-3 text-sm font-semibold text-white shadow-md transition hover:from-white hover:to-white hover:text-[#102A4C]"
           >
             ← Back to Programs
           </Link>
@@ -104,7 +104,7 @@ export default function JeeMain() {
       </section>
 
       {/* SUBJECTS */}
-      <section className="bg-white py-16">
+      <section className="bg-slate-100 py-16">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
           <p className="text-[#F58220] text-sm font-semibold">THE CURRICULUM</p>
 

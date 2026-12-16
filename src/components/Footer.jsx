@@ -56,7 +56,7 @@ const CURRENT_YEAR = new Date().getFullYear();
 
 function Footer() {
   return (
-    <footer className="bg-[#061830] text-slate-200 border-t-4 border-amber-500">
+    <footer className="bg-linear-to-br from-[#061224] via-[#0B1F3A] to-[#102A4C] text-slate-100 border-t-4 border-sky-500">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {/* Left Side: Logo & Academy Info */}
@@ -65,15 +65,15 @@ function Footer() {
               <img
                 src="/logo.png"
                 alt="Rizen Science Academy Logo"
-                className="h-20 w-20 rounded-full bg-white p-1 object-contain shadow-md ring-2 ring-amber-400"
+                className="h-20 w-20 rounded-full bg-white p-1 object-contain shadow-md ring-2 ring-sky-400/50"
               />
             </Link>
             <div>
-              <h2 className="text-lg font-bold tracking-wide text-white">
+              <h2 className="bg-linear-to-r from-white to-sky-300 bg-clip-text text-lg font-bold tracking-wide text-transparent">
                 RiZEN SCIENCE ACADEMY
               </h2>
               <p className="mt-1 text-sm text-slate-300 leading-relaxed">
-                Empowering students with strong scientific foundations and academic excellence.
+                Classroom coaching in Sadar, Nagpur for IIT-JEE, NEET, MHT-CET and NDA.
               </p>
             </div>
           </div>
@@ -83,7 +83,7 @@ function Footer() {
             aria-label="Footer navigation"
             className="flex flex-col items-center sm:items-start"
           >
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-3">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-3">
               Quick Links
             </h3>
             <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 sm:flex-col sm:gap-y-2">
@@ -91,7 +91,7 @@ function Footer() {
                 <li key={link.label}>
                   <Link
                     to={link.href}
-                    className="text-sm font-medium text-slate-300 transition-colors duration-200 hover:text-amber-400"
+                    className="text-sm font-medium text-slate-200 transition-colors duration-200 hover:text-sky-300"
                   >
                     {link.label}
                   </Link>
@@ -102,7 +102,7 @@ function Footer() {
 
           {/* Contact Info: Call Us, Email, Location */}
           <div className="flex flex-col items-center sm:items-start">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-3">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-3">
               Contact Info
             </h3>
             <ul className="space-y-3 text-sm text-slate-300">
@@ -111,7 +111,7 @@ function Footer() {
                   key={label}
                   className="flex items-start gap-3"
                 >
-                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-800/80 text-amber-400 border border-slate-700">
+                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10 text-sky-300 border border-sky-400/30">
                     <Icon className="h-3.5 w-3.5" aria-hidden="true" />
                   </span>
                   <div className="text-left">
@@ -121,12 +121,12 @@ function Footer() {
                     {href ? (
                       <a
                         href={href}
-                        className="wrap-break-word font-medium transition-colors duration-200 hover:text-amber-400"
+                        className="wrap-break-word font-medium text-white transition-colors duration-200 hover:text-sky-300"
                       >
                         {value}
                       </a>
                     ) : (
-                      <p>{value}</p>
+                      <p className="text-white">{value}</p>
                     )}
                   </div>
                 </li>
@@ -136,7 +136,7 @@ function Footer() {
 
           {/* Right Side: Social Icons */}
           <div className="flex flex-col items-center sm:items-start lg:items-end">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-amber-400 mb-3">
+            <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-3">
               Follow Us
             </h3>
             <div className="flex items-center gap-3">
@@ -147,7 +147,7 @@ function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className={`flex h-10 w-10 items-center justify-center rounded-full border border-slate-600 bg-slate-800/70 text-slate-200 transition-all duration-200 ${hoverClass}`}
+                  className={`flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/10 text-white transition-all duration-200 ${hoverClass}`}
                 >
                   <Icon className="h-4 w-4" />
                 </a>
@@ -157,13 +157,13 @@ function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-8 border-t border-slate-700/70 pt-6 flex flex-col items-center justify-between gap-2 text-center text-xs sm:text-sm text-slate-400 sm:flex-row">
+        <div className="mt-8 border-t border-white/15 pt-6 flex flex-col items-center justify-between gap-2 text-center text-xs sm:text-sm text-slate-300 sm:flex-row">
           <p>
             &copy; {CURRENT_YEAR} Rizen Science Academy. All rights reserved.
           </p>
           <p>
             Website Design and Developed by{" "}
-            <span className="font-semibold text-amber-400">Royals Webtech</span>
+            <span className="font-semibold text-sky-300">Royals Webtech</span>
           </p>
         </div>
       </div>

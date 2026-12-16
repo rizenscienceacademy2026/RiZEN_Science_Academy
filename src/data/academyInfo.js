@@ -5,7 +5,7 @@ const MAP_QUERY = encodeURIComponent(
 export const ACADEMY_INFO = {
   name: "RiZEN Science Academy",
   shortDescription:
-    "Empowering students with strong scientific foundations and academic excellence.",
+    "Classroom coaching in Sadar, Nagpur for IIT-JEE, NEET, MHT-CET and NDA.",
   logoPath: "/Logo.png",
   phoneDisplay: "+91 8087811865",
   phoneHref: "tel:+918087811865",

@@ -25,20 +25,6 @@ const students = [
     image:
       "https://vidyadooteducation.com/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-11_21_09-PM.png",
   },
-  {
-    id: 4,
-    name: "Student Four",
-    college: "Engineering",
-    achievement: "95.50 Percentile",
-    image: "/students/student4.jpg",
-  },
-  {
-    id: 5,
-    name: "Student Five",
-    college: "Medical",
-    achievement: "Medical Selection",
-    image: "/students/student5.jpg",
-  },
 ];
 
 const colleges = [
@@ -102,33 +88,32 @@ const TopAchievers = () => {
   }, [visibleCards]);
 
   return (
-    <section className="relative mb-12 sm:mb-16 lg:mb-20 overflow-hidden bg-[#f4f7fd] px-4 py-12 sm:px-6 sm:py-16 lg:px-10">
+    <section className="relative overflow-hidden bg-linear-to-b from-slate-100 via-blue-50/60 to-slate-200 px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:pb-20">
 
-      <div className="pointer-events-none absolute -right-32 bottom-20 h-64 w-64 rounded-full bg-orange-100/50 blur-3xl sm:h-72 sm:w-72" />
+      <div className="pointer-events-none absolute -right-32 bottom-20 h-64 w-64 rounded-full bg-sky-200/40 blur-3xl sm:h-72 sm:w-72" />
 
       <div className="relative mx-auto max-w-[1450px]">
 
         {/* Heading Section */}
         <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-14">
 
-          <span className="inline-block rounded-full bg-orange-100 px-5 py-2 text-xs font-bold tracking-[2px] text-orange-700 sm:px-7 sm:py-3 sm:text-sm">
+          <span className="inline-block rounded-full border border-blue-200 bg-white/85 px-5 py-2 text-xs font-bold tracking-[2px] text-[#1E3A8A] shadow-xs sm:px-7 sm:py-3 sm:text-sm">
             TOP ACHIEVERS
           </span>
 
-          <h2 className="mt-6 text-3xl font-bold leading-tight text-[#1c2948] sm:mt-8 sm:text-4xl md:text-5xl lg:text-[54px]">
+          <h2 className="mt-6 text-3xl font-bold leading-tight text-[#0B1F3A] sm:mt-8 sm:text-4xl md:text-5xl lg:text-[54px]">
             Proud Students of
-            <span className="mt-1 block text-orange-400">
+            <span className="mt-1 block bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-sky-500 bg-clip-text text-transparent">
               Rizen Science Academy
             </span>
           </h2>
 
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-500 sm:mt-6 sm:text-base md:text-lg">
-            Our students have achieved excellent scores and secured
-            admission in reputed colleges through dedication, expert
-            guidance and continuous support.
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-600 sm:mt-6 sm:text-base md:text-lg">
+            Our students have secured strong scores and admissions in reputed
+            colleges through regular classroom practice and faculty guidance.
           </p>
 
-          <div className="mx-auto mt-5 h-1 w-16 rounded-full bg-orange-500 sm:mt-6 sm:w-20" />
+          <div className="mx-auto mt-5 h-1 w-16 rounded-full bg-linear-to-r from-[#1E3A8A] to-sky-400 sm:mt-6 sm:w-20" />
 
         </div>
 
@@ -230,11 +215,10 @@ const TopAchievers = () => {
                   onClick={() => setCurrentIndex(index)}
                   aria-label={`Go to slide ${index + 1}`}
                   aria-current={currentIndex === index ? "true" : undefined}
-                  className={`h-2 rounded-full transition-all duration-300 sm:h-2.5 ${
-                    currentIndex === index
-                      ? "w-6 bg-blue-700 sm:w-8"
-                      : "w-2 bg-slate-300 hover:bg-orange-400 sm:w-2.5"
-                  }`}
+                  className={`h-2 rounded-full transition-all duration-300 sm:h-2.5 ${currentIndex === index
+                    ? "w-6 bg-blue-700 sm:w-8"
+                    : "w-2 bg-slate-300 hover:bg-orange-400 sm:w-2.5"
+                    }`}
                 />
 
               ))}
@@ -254,12 +238,12 @@ const TopAchievers = () => {
         </div>
 
         {/* College Admission Section */}
-        <div className="relative mt-12 overflow-hidden rounded-2xl bg-[#051837] px-4 py-9 text-center shadow-xl sm:mt-16 sm:rounded-[28px] sm:px-8 sm:py-12 lg:px-10 lg:py-14">
+        <div className="relative mt-12 overflow-hidden rounded-2xl border border-[#E5D3B8] bg-[#FDF6EC] px-4 py-9 text-center shadow-lg sm:mt-16 sm:rounded-[28px] sm:px-8 sm:py-12 lg:px-10 lg:py-14">
 
           {/* Background Decoration */}
-          <div className="pointer-events-none absolute -right-20 -top-28 h-52 w-52 rounded-full border-[25px] border-white/5 sm:h-64 sm:w-64 sm:border-[35px]" />
+          <div className="pointer-events-none absolute -right-20 -top-28 h-52 w-52 rounded-full border-[25px] border-[#991B1B]/5 sm:h-64 sm:w-64 sm:border-[35px]" />
 
-          <p className="relative mb-6 text-xs font-semibold tracking-[1.5px] text-blue-100 sm:mb-8 sm:text-sm sm:tracking-[2px]">
+          <p className="relative mb-6 text-xs font-bold tracking-[1.5px] text-[#991B1B] sm:mb-8 sm:text-sm sm:tracking-[2px]">
             OUR STUDENTS GOT ADMISSION IN
           </p>
 
@@ -269,7 +253,7 @@ const TopAchievers = () => {
 
               <span
                 key={index}
-                className="cursor-default rounded-full border border-white/20 bg-white/10 px-3 py-2 text-xs font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-blue-700 sm:px-5 sm:py-3 sm:text-sm md:px-6"
+                className="cursor-default rounded-full border border-[#991B1B]/25 bg-white px-3 py-2 text-xs font-semibold text-[#991B1B] transition-all duration-300 hover:-translate-y-1 hover:bg-[#991B1B] hover:text-white sm:px-5 sm:py-3 sm:text-sm md:px-6"
               >
                 {college}
               </span>

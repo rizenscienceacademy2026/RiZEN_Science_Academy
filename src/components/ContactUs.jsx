@@ -161,78 +161,26 @@ function ContactUs() {
     : ACADEMY_INFO.whatsappHref;
 
   return (
-    <main id="contact" className="bg-slate-50 text-slate-800">
+    <main id="contact" className="bg-linear-to-b from-slate-50 via-blue-50/50 to-slate-200 text-slate-800">
 
       {/* Hero Banner */}
-      <header className="relative overflow-hidden bg-linear-to-br from-[#041226] via-[#082246] to-[#0f3460] text-white pb-24 pt-12 sm:pt-16">
-
-        {/* Existing Background Decoration */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-amber-500/15 blur-3xl"
-        />
-
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-sky-400/10 blur-3xl"
-        />
-
-        {/* Animated Science Background */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
-        >
-
-          {/* Science Grid */}
-          <div
-            className="science-grid absolute inset-0 opacity-30"
-            style={{
-              backgroundImage: `
-                linear-gradient(rgba(7,149,181,0.20) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(7,149,181,0.20) 1px, transparent 1px)
-              `,
-              backgroundSize: "45px 45px",
-            }}
-          />
-
-          {/* Glowing Background */}
-          <div className="absolute -right-20 top-10 h-72 w-72 rounded-full bg-[#0795B5]/20 blur-[100px] animate-pulse" />
-
-          <div className="absolute bottom-0 left-[8%] h-64 w-64 rounded-full bg-[#D9A52B]/10 blur-[100px] animate-pulse" />
-
-          {/* Orbital Rings */}
-          <div className="science-orbit science-orbit-one absolute right-[5%] top-1/2 hidden h-97.5 w-97.5 -translate-y-1/2 rounded-full border border-[#0795B5]/25 animate-[spin_35s_linear_infinite] lg:block" />
-
-          <div className="science-orbit science-orbit-two absolute right-[8%] top-1/2 hidden h-77.5 w-77.5 -translate-y-1/2 rotate-45 rounded-full border border-[#D9A52B]/25 animate-[spin_28s_linear_infinite_reverse] lg:block" />
-
-          <div className="science-orbit science-orbit-three absolute right-[12%] top-1/2 hidden h-57.5 w-57.5 -translate-y-1/2 -rotate-45 rounded-full border border-white/15 animate-[spin_22s_linear_infinite] lg:block" />
-
-          {/* Floating Particles */}
-          <span className="science-particle absolute right-[12%] top-[18%] h-3 w-3 rounded-full bg-[#D9A52B] animate-ping" />
-
-          <span className="science-particle absolute right-[31%] top-[68%] h-2 w-2 rounded-full bg-[#0795B5] animate-pulse" />
-
-          <span className="science-particle absolute right-[5%] bottom-[18%] h-4 w-4 rounded-full bg-[#D9A52B]/80 animate-bounce" />
-
-          <span className="science-particle absolute left-[42%] top-[15%] h-2 w-2 rounded-full bg-white/70 animate-pulse" />
-
-        </div>
+      <header className="relative overflow-hidden bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] border-b border-sky-500/30 text-white pb-24 pt-12 sm:pt-16">
 
         {/* Hero Content */}
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center mt-10">
 
-          <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-amber-300">
+          <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/35 bg-white/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-sky-300">
             Admissions &amp; Career Counseling
           </span>
 
           <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
             Connect With{" "}
-            <span className="text-amber-400">
+            <span className="bg-linear-to-r from-sky-300 to-cyan-200 bg-clip-text text-transparent">
               {ACADEMY_INFO.name}
             </span>
           </h1>
 
-          <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-slate-300">
+          <p className="mx-auto mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-slate-200">
             Reach our Sadar, Nagpur institute directly by call, WhatsApp, email, or
             enquiry form for IIT-JEE, NEET, MHT-CET, NDA, and Foundation admissions.
           </p>

@@ -40,30 +40,30 @@ const subjects = [
 
 export default function JeePage() {
   return (
-    <main className="min-h-screen bg-[#F1F5FA] text-[#173653]">
+    <main className="min-h-screen bg-linear-to-b from-slate-50 via-blue-50/50 to-slate-200 text-[#173653]">
       {/* HERO */}
-      <Link to="/iit-jee" className="block">
+      <Link to="/iit-jee" className="block bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] text-white">
         <section className="max-w-7xl mt-20 md:mt-24 mx-auto px-5 md:px-10 py-16 md:py-14 cursor-pointer">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
             {/* LEFT: TEXT */}
             <div>
-              <p className="text-[#F58220] font-semibold text-sm tracking-wider">
+              <p className="text-sky-300 font-semibold text-sm tracking-wider">
                 IIT-JEE PREPARATION
               </p>
 
-              <h1 className="text-4xl md:text-6xl font-bold text-[#073B70] leading-tight mt-5">
+              <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight mt-5">
                 Dream. Prepare.
-                <span className="text-[#F58220]"> Achieve.</span>
+                <span className="bg-linear-to-r from-sky-300 to-cyan-200 bg-clip-text text-transparent"> Achieve.</span>
               </h1>
 
-              <p className="text-slate-500 mt-6 text-base md:text-lg leading-relaxed">
+              <p className="text-slate-200 mt-6 text-base md:text-lg leading-relaxed">
                 Expert guidance. Structured preparation. Your journey towards
                 success starts here.
               </p>
 
               <Link
                 to="/"
-                className="inline-block mt-8 bg-[#073B70] text-white px-7 py-3 rounded-md font-semibold text-sm hover:bg-[#F58220] transition"
+                className="inline-block mt-8 rounded-lg bg-linear-to-r from-sky-500 to-blue-600 px-7 py-3 text-sm font-semibold text-white shadow-md transition hover:from-white hover:to-white hover:text-[#102A4C]"
               >
                 ← Back to Programs
               </Link>
@@ -82,7 +82,7 @@ export default function JeePage() {
       </Link>
 
       {/* PROGRAMS */}
-      <section id="programs" className="bg-white py-16 md:py-16">
+      <section id="programs" className="bg-slate-100 py-16 md:py-16">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
           <div className="mb-10">
             <p className="text-[#F58220] text-sm font-semibold">OUR PROGRAMS</p>

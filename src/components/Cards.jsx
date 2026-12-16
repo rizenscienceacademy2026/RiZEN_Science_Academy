@@ -38,22 +38,22 @@ const courses = [
 
 export default function Cards() {
   return (
-    <section className="bg-slate-100 px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
+    <section className="border-b border-slate-300 bg-linear-to-b from-slate-50 via-blue-50/70 to-slate-200 px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-20">
 
       {/* Heading */}
       <div className="mx-auto mb-9 max-w-3xl text-center sm:mb-12">
 
-        <span className="text-sm font-bold tracking-[3px] text-blue-600 sm:text-lg">
+        <span className="inline-block rounded-full border border-blue-200 bg-white/80 px-4 py-1 text-xs font-bold tracking-[3px] text-[#1E3A8A] shadow-xs sm:text-sm">
           OUR COURSES
         </span>
 
-        <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#102A4C] sm:text-4xl md:text-5xl">
-          Choose Your Dream Course
+        <h2 className="mt-3 bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-sky-500 bg-clip-text text-2xl font-extrabold tracking-tight text-transparent sm:text-4xl md:text-5xl">
+          Courses We Offer
         </h2>
 
-        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-500 sm:text-base">
-          Expert guidance. Structured preparation. Your journey towards
-          success starts here.
+        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-gray-600 sm:text-base">
+          Focused classroom coaching for IIT-JEE, NEET, MHT-CET and NDA in
+          40-student batches.
         </p>
 
       </div>
@@ -77,12 +77,12 @@ export default function Cards() {
             />
 
             {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-linear-to-t from-[#102A4C] via-[#102A4C]/20 to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-[#08172E] via-[#102A4C]/50 to-sky-400/10" />
 
             {/* Default Content */}
             <div className="absolute inset-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">
 
-              <span className="text-[10px] font-bold tracking-[2.5px] text-blue-300 sm:text-xs">
+              <span className="text-[10px] font-bold tracking-[2.5px] text-sky-300 sm:text-xs">
                 {course.category}
               </span>
 
@@ -90,8 +90,8 @@ export default function Cards() {
                 {course.name}
               </h3>
 
-              <p className="mt-1 text-xs text-slate-300 sm:text-sm">
-                Dream. Prepare. Achieve.
+              <p className="mt-1 text-xs text-slate-200 sm:text-sm">
+                Classroom &amp; Test Series
               </p>
 
               <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-white/10 text-lg text-white backdrop-blur-sm sm:right-7 sm:top-7">
@@ -101,11 +101,11 @@ export default function Cards() {
             </div>
 
             {/* Hover Details */}
-            <div className="absolute inset-0 flex items-center justify-center bg-[#102A4C]/85 p-5 opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100 sm:p-7">
+            <div className="absolute inset-0 flex items-center justify-center bg-linear-to-br from-[#08172E]/95 via-[#102A4C]/90 to-[#1E3A8A]/85 p-5 opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100 sm:p-7">
 
               <div className="w-full">
 
-                <span className="text-[10px] font-bold tracking-[2.5px] text-blue-300 sm:text-xs">
+                <span className="text-[10px] font-bold tracking-[2.5px] text-sky-300 sm:text-xs">
                   {course.category}
                 </span>
 
@@ -113,7 +113,7 @@ export default function Cards() {
                   {course.name}
                 </h3>
 
-                <div className="my-3 h-1 w-12 rounded-full bg-blue-500 sm:my-4" />
+                <div className="my-3 h-1 w-12 rounded-full bg-linear-to-r from-sky-400 to-blue-500 sm:my-4" />
 
                 {/* Course Details */}
                 <div className="space-y-2">
@@ -122,13 +122,13 @@ export default function Cards() {
                       key={index}
                       className="flex items-center gap-3 text-xs text-slate-200 sm:text-sm"
                     >
-                      <span className="text-blue-400">✦</span>
+                      <span className="text-sky-400">✦</span>
                       {detail}
                     </div>
                   ))}
                 </div>
 
-                <span className="mt-4 inline-flex items-center gap-3 rounded-lg bg-blue-600 px-4 py-2.5 text-xs font-bold text-white transition-all duration-300 hover:bg-white hover:text-[#102A4C] sm:mt-5 sm:px-5 sm:text-sm">
+                <span className="mt-4 inline-flex items-center gap-3 rounded-lg bg-linear-to-r from-sky-500 to-blue-600 px-4 py-2.5 text-xs font-bold text-white shadow-md transition-all duration-300 hover:from-white hover:to-white hover:text-[#102A4C] sm:mt-5 sm:px-5 sm:text-sm">
                   Explore Course
                   <span>↗</span>
                 </span>
@@ -142,13 +142,14 @@ export default function Cards() {
       </div>
 
       {/* Academy Description */}
-      <div className="mx-auto mt-10 max-w-4xl px-2 text-center sm:mt-14">
+      <div className="mx-auto mt-10 max-w-4xl rounded-2xl bg-linear-to-r from-[#08172E] via-[#102A4C] to-[#1E3A8A] px-6 py-7 text-center shadow-lg sm:mt-14 sm:px-10 sm:py-8">
 
-        <p className="text-base leading-relaxed text-blue-950 sm:text-lg md:text-xl">
+        <p className="text-base leading-relaxed text-slate-100 sm:text-lg md:text-xl">
           Empowering young minds through the power of science, innovation,
-          and discovery.</p>
-        <p className="text-base leading-relaxed text-blue-950 sm:text-lg md:text-xl">
-          <span className="font-bold text-blue-800">
+          and discovery.
+        </p>
+        <p className="mt-1 text-base leading-relaxed text-slate-200 sm:text-lg md:text-xl">
+          <span className="bg-linear-to-r from-sky-300 to-cyan-200 bg-clip-text font-bold text-transparent">
             {" "}At Rizen Science Academy,
           </span>
           {" "}we create an engaging learning environment where curiosity

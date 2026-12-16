@@ -153,29 +153,11 @@ function About() {
   ];
 
   return (
-    <main className="overflow-hidden bg-white text-[#071B35]">
+    <main className="overflow-hidden bg-slate-200 text-[#111827]">
 
       {/* ================= HERO ================= */}
 
-      <section className="relative flex min-h-135 items-center overflow-hidden bg-[#071B35] px-5 py-24 sm:px-8 lg:px-16">
-
-        {/* Background Effects */}
-
-        <div className="absolute -right-20 -top-20 h-80 w-80 animate-pulse rounded-full bg-[#0795B5]/20 blur-[100px]" />
-
-        <div className="absolute -bottom-24 left-1/4 h-80 w-80 animate-pulse rounded-full bg-[#D9A52B]/10 blur-[100px]" />
-
-        <div className="pointer-events-none absolute right-10 top-20 hidden h-72 w-72 animate-spin rounded-full border border-[#0795B5]/20 [animation-duration:35s] lg:block" />
-
-        <div className="pointer-events-none absolute right-20 top-32 hidden h-52 w-52 animate-spin rounded-full border border-[#D9A52B]/30 [animation-duration:25s] lg:block" />
-
-        {/* Floating Particles */}
-
-        <div className="absolute right-[15%] top-[20%] h-3 w-3 animate-bounce rounded-full bg-[#D9A52B]" />
-
-        <div className="absolute right-[32%] bottom-[25%] h-2 w-2 animate-pulse rounded-full bg-[#0795B5]" />
-
-        <div className="absolute left-[45%] top-[18%] h-2 w-2 animate-ping rounded-full bg-white/70" />
+      <section className="relative flex min-h-135 items-center overflow-hidden bg-linear-to-br from-slate-50 via-blue-50/70 to-slate-200 border-b border-[#E5E7EB] px-5 py-24 sm:px-8 lg:px-16">
 
         {/* Hero Content */}
 
@@ -183,35 +165,35 @@ function About() {
 
           <Reveal direction="left">
 
-            <span className="inline-flex rounded-full border border-[#D9A52B]/40 bg-white/10 px-5 py-2 text-sm font-semibold text-[#F1C75B]">
+            <span className="inline-flex rounded-full border border-[#1E3A8A]/25 bg-[#1E3A8A]/10 px-5 py-2 text-sm font-semibold text-[#1E3A8A]">
               About Rizen Science Academy
             </span>
 
-            <h1 className="mt-7 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="mt-7 text-4xl font-extrabold leading-tight text-[#111827] sm:text-5xl lg:text-6xl">
 
-              Building Strong
+              Strong Concepts.
 
-              <span className="block text-[#D9A52B]">
-                Foundations.
+              <span className="block bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-sky-500 bg-clip-text text-transparent">
+                Consistent Practice.
               </span>
 
-              Shaping Bright Futures.
+              Personal Attention.
 
             </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
+            <p className="mt-6 max-w-xl text-base leading-8 text-[#4B5563] sm:text-lg">
 
-              At Rizen Science Academy, we believe that strong concepts,
-              consistent practice and the right academic guidance create
-              successful learners.
+              At Rizen Science Academy in Sadar, Nagpur, we focus on clear
+              concepts, daily classroom practice, and direct faculty guidance
+              in 40-student batches.
 
             </p>
 
             <Link
               to="/courses"
-              className="group mt-8 inline-flex items-center gap-3 rounded-lg bg-[#D9A52B] px-7 py-4 font-bold text-[#071B35] transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
+              className="group mt-8 inline-flex items-center gap-3 rounded-lg bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-blue-600 px-7 py-4 font-bold text-white shadow-lg shadow-blue-900/20 transition-all duration-300 hover:-translate-y-1 hover:from-[#102A4C] hover:to-sky-500 hover:shadow-xl"
             >
-              Explore Our Courses
+              View Our Courses
 
               <FaArrowRight className="transition-transform duration-300 group-hover:translate-x-2" />
 
@@ -225,22 +207,22 @@ function About() {
 
             <div className="relative">
 
-              <div className="absolute -inset-3 rounded-3xl border border-[#D9A52B]/40" />
+              <div className="absolute -inset-3 rounded-3xl border border-[#1E3A8A]/25" />
 
               <img
                 src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
-                alt="Students at an educational institution"
+                alt="Students at Rizen Science Academy"
                 className="relative h-75 w-full rounded-2xl object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.03] sm:h-105"
               />
 
-              <div className="absolute -bottom-6 -left-3 rounded-xl border border-white/10 bg-white p-5 shadow-xl sm:-left-8">
+              <div className="absolute -bottom-6 -left-3 rounded-xl border border-sky-400/25 bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] p-5 text-white shadow-xl sm:-left-8">
 
-                <p className="text-sm font-semibold text-gray-500">
-                  Our Commitment
+                <p className="text-sm font-semibold text-sky-300">
+                  Our Approach
                 </p>
 
-                <h3 className="mt-1 text-lg font-extrabold text-[#071B35]">
-                  Learn. Understand. Grow.
+                <h3 className="mt-1 text-lg font-extrabold text-white">
+                  Learn. Practice. Improve.
                 </h3>
 
               </div>
@@ -256,7 +238,7 @@ function About() {
 
       {/* ================= MISSION & VISION ================= */}
 
-      <section className="bg-[#F4F8FB] px-5 py-20 sm:px-8 lg:px-16">
+      <section className="bg-slate-100 px-5 py-20 sm:px-8 lg:px-16">
 
         <div className="mx-auto max-w-7xl">
 
@@ -394,31 +376,31 @@ function About() {
 
       {/* ================= TEACHING APPROACH ================= */}
 
-      <section className="overflow-hidden bg-[#071B35] px-5 py-20 text-white sm:px-8 lg:px-16">
+      <section className="overflow-hidden bg-slate-200 border-y border-[#E5E7EB] px-5 py-20 text-[#111827] sm:px-8 lg:px-16">
 
         <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-2">
 
           <Reveal direction="left">
 
-            <span className="text-sm font-bold uppercase tracking-[3px] text-[#D9A52B]">
+            <span className="text-sm font-bold uppercase tracking-[3px] text-[#1E3A8A]">
               How We Teach
             </span>
 
-            <h2 className="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl text-[#111827]">
 
               Learning That Goes
 
-              <span className="text-[#D9A52B]">
+              <span className="text-[#1E3A8A]">
                 {" "}Beyond Textbooks
               </span>
 
             </h2>
 
-            <p className="mt-6 leading-8 text-slate-300">
+            <p className="mt-6 leading-8 text-[#4B5563]">
 
-              Effective education is not just about completing a syllabus.
-              It is about understanding concepts, applying knowledge and
-              developing the confidence to solve problems.
+              Effective preparation is not just about finishing a syllabus.
+              It is about understanding concepts, solving questions daily,
+              and getting doubts cleared on time.
 
             </p>
 
@@ -431,9 +413,9 @@ function About() {
                   className="group flex items-start gap-4 transition-transform duration-300 hover:translate-x-2"
                 >
 
-                  <FaCheckCircle className="mt-1 shrink-0 text-lg text-[#D9A52B]" />
+                  <FaCheckCircle className="mt-1 shrink-0 text-lg text-[#1E3A8A]" />
 
-                  <p className="text-slate-200">
+                  <p className="text-[#111827]">
                     {item}
                   </p>
 
@@ -468,7 +450,7 @@ function About() {
 
       {/* ================= ACADEMIC PROGRAMS ================= */}
 
-      <section className="bg-[#F4F8FB] px-5 py-20 sm:px-8 lg:px-16">
+      <section className="bg-slate-100 px-5 py-20 sm:px-8 lg:px-16">
 
         <div className="mx-auto max-w-7xl">
 
@@ -601,7 +583,7 @@ function About() {
 
       {/* ================= WHY CHOOSE US ================= */}
 
-      <section className="bg-[#F4F8FB] px-5 py-20 sm:px-8 lg:px-16">
+      <section className="bg-slate-100 px-5 py-20 sm:px-8 lg:px-16">
 
         <div className="mx-auto max-w-7xl">
 
@@ -662,34 +644,34 @@ function About() {
 
             <Reveal direction="right" delay={150}>
 
-              <div className="group rounded-2xl bg-[#071B35] p-8 text-white shadow-xl transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl sm:p-10">
+              <div className="group rounded-2xl border border-[#E5E7EB] bg-slate-200 p-8 text-[#111827] shadow-xl transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl sm:p-10">
 
-                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-[#D9A52B] text-2xl text-[#071B35] transition-transform duration-300 group-hover:rotate-6">
+                <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-[#1E3A8A] text-2xl text-white transition-transform duration-300 group-hover:rotate-6">
 
                   <FaGraduationCap />
 
                 </div>
 
-                <h3 className="text-2xl font-bold sm:text-3xl">
-                  More Than Just Education
+                <h3 className="text-2xl font-bold text-[#1E3A8A] sm:text-3xl">
+                  More Than Just Classroom Lectures
                 </h3>
 
-                <p className="mt-5 leading-8 text-slate-300">
+                <p className="mt-5 leading-8 text-[#4B5563]">
 
-                  Education is a journey of continuous improvement. We aim
-                  to help students develop the knowledge, discipline and
-                  confidence that will support them beyond the classroom.
+                  Consistent daily practice, small batches of 40 students, and
+                  direct faculty guidance help students build steady confidence
+                  for board and entrance exams.
 
                 </p>
 
-                <div className="mt-8 border-t border-white/20 pt-6">
+                <div className="mt-8 border-t border-[#E5E7EB] pt-6">
 
-                  <p className="text-lg font-semibold text-[#D9A52B]">
-                    Learn. Understand. Grow.
+                  <p className="text-lg font-semibold text-[#1E3A8A]">
+                    Learn. Practice. Improve.
                   </p>
 
-                  <p className="mt-2 text-sm text-slate-400">
-                    Rizen Science Academy
+                  <p className="mt-2 text-sm text-[#4B5563]">
+                    Rizen Science Academy • Sadar, Nagpur
                   </p>
 
                 </div>

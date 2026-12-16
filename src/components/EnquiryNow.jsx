@@ -103,7 +103,7 @@ function EnquiryNow() {
         <section
             id="enquire"
             aria-label="Course Admission Enquiry"
-            className="relative isolate min-h-screen overflow-hidden bg-slate-50 px-4 pt-32 pb-12 sm:px-6 sm:pt-36 sm:pb-16 lg:px-8"
+            className="relative isolate min-h-screen overflow-hidden bg-linear-to-b from-slate-50 via-blue-50/70 to-slate-200 px-4 pt-32 pb-12 sm:px-6 sm:pt-36 sm:pb-16 lg:px-8"
         >
 
             {/* Enquiry Container */}
