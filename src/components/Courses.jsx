@@ -6,7 +6,7 @@ const courses = [
     id: 1,
     name: "IIT-JEE",
     category: "ENGINEERING",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/iit-jee.png",
+    image: "/RIZEN_JEE.png",
     details: ["Expert Faculty", "Structured Preparation", "Regular Mock Tests"],
     link: "/iit-jee",
   },
@@ -14,7 +14,7 @@ const courses = [
     id: 2,
     name: "NEET",
     category: "MEDICAL",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/neet.png",
+    image: "/RIZEN_NEET.png",
     details: ["Experienced Mentors", "Concept-Based Learning", "Practice Sessions"],
     link: "/neet",
   },
@@ -22,7 +22,7 @@ const courses = [
     id: 3,
     name: "MHT-CET",
     category: "MAHARASHTRA",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/mhtcet.png",
+    image: "/RIZEN_MHT_CET.png",
     details: ["Complete CET Preparation", "Exam-Oriented Learning", "Regular Tests"],
     link: "/mht-cet",
   },
@@ -30,7 +30,7 @@ const courses = [
     id: 4,
     name: "NDA",
     category: "DEFENCE",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/nda.png",
+    image: "/RIZEN_NDA.png",
     details: ["Defence Exam Guidance", "Academic Preparation", "Personality Development"],
     link: "/nda",
   },
@@ -38,20 +38,20 @@ const courses = [
 
 export default function Courses() {
   return (
-    <section className="bg-linear-to-b from-slate-50 via-blue-50/70 to-slate-200 px-4 pt-32 pb-12 sm:px-6 sm:pt-36 sm:pb-16 lg:px-10 lg:pt-40 lg:pb-20">
+    <section className="bg-gradient-to-b from-slate-50 via-slate-100 to-slate-200 px-4 pt-32 pb-12 sm:px-6 sm:pt-36 sm:pb-16 lg:px-10 lg:pt-40 lg:pb-20">
 
       {/* Heading */}
       <div className="mx-auto mb-9 max-w-3xl text-center sm:mb-12">
 
-        <span className="inline-block rounded-full border border-blue-200 bg-white/80 px-4 py-1 text-xs font-bold tracking-[3px] text-[#1E3A8A] shadow-xs sm:text-sm">
+        <span className="inline-block rounded-full border border-slate-200 bg-white px-4 py-1 text-xs font-bold tracking-[3px] text-[#073B70] shadow-sm sm:text-sm">
           OUR COURSES
         </span>
 
-        <h2 className="mt-3 bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-sky-500 bg-clip-text text-2xl font-extrabold tracking-tight text-transparent sm:text-4xl md:text-5xl">
+        <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-[#073B70] sm:text-4xl md:text-5xl">
           Courses We Offer
         </h2>
 
-        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-gray-600 sm:text-base">
+        <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
           Focused classroom coaching for IIT-JEE, NEET, MHT-CET and NDA in
           40-student batches.
         </p>
@@ -65,7 +65,7 @@ export default function Courses() {
           <Link
             to={course.link}
             key={course.id}
-            className="group relative block h-57.5 cursor-pointer overflow-hidden rounded-2xl bg-[#102A4C] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-65 md:h-72.5 lg:h-77.5"
+            className="group relative block h-57.5 cursor-pointer overflow-hidden rounded-2xl bg-[#073B70] shadow-md transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl sm:h-65 md:h-72.5 lg:h-77.5"
           >
 
             {/* Background Image */}
@@ -73,16 +73,13 @@ export default function Courses() {
               src={course.image}
               alt={course.name}
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
-
-            {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-linear-to-t from-[#08172E] via-[#102A4C]/50 to-sky-400/10" />
-
+            
             {/* Default Content */}
-            <div className="absolute inset-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">
+            <div className="absolute inset-0 z-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">
 
-              <span className="text-[10px] font-bold tracking-[2.5px] text-sky-300 sm:text-xs">
+              <span className="text-[10px] font-bold tracking-[2.5px] text-slate-200 sm:text-xs">
                 {course.category}
               </span>
 
@@ -94,18 +91,18 @@ export default function Courses() {
                 Classroom &amp; Test Series
               </p>
 
-              <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-white/10 text-lg text-white backdrop-blur-sm sm:right-7 sm:top-7">
+              <span className="absolute right-5 top-5 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-white/15 text-lg text-white backdrop-blur-sm sm:right-7 sm:top-7">
                 ↗
               </span>
 
             </div>
 
-            {/* Hover Details */}
-            <div className="absolute inset-0 flex items-center justify-center bg-linear-to-br from-[#08172E]/95 via-[#102A4C]/90 to-[#1E3A8A]/85 p-5 opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100 sm:p-7">
+            {/* Deep Navy Hover Details */}
+            <div className="absolute inset-0 z-10 flex items-center justify-center bg-[#073B70]/0 p-5 opacity-0 backdrop-blur-0 transition-all duration-500 ease-in-out group-hover:bg-[#073B70]/95 group-hover:opacity-100 group-hover:backdrop-blur-sm sm:p-7">
 
-              <div className="w-full">
+              <div className="w-full translate-y-4 transition-transform duration-500 group-hover:translate-y-0">
 
-                <span className="text-[10px] font-bold tracking-[2.5px] text-sky-300 sm:text-xs">
+                <span className="text-[10px] font-bold tracking-[2.5px] text-slate-300 sm:text-xs">
                   {course.category}
                 </span>
 
@@ -113,22 +110,21 @@ export default function Courses() {
                   {course.name}
                 </h3>
 
-                <div className="my-3 h-1 w-12 rounded-full bg-linear-to-r from-sky-400 to-blue-500 sm:my-4" />
+                <div className="my-3 h-1 w-12 rounded-full bg-white sm:my-4" />
 
                 {/* Course Details */}
                 <div className="space-y-2">
                   {course.details.map((detail, index) => (
-                    <div
+                    <p
                       key={index}
-                      className="flex items-center gap-3 text-xs text-slate-200 sm:text-sm"
+                      className="text-xs font-medium text-slate-200 sm:text-sm"
                     >
-                      <span className="text-sky-400">✦</span>
                       {detail}
-                    </div>
+                    </p>
                   ))}
                 </div>
 
-                <span className="mt-4 inline-flex items-center gap-3 rounded-lg bg-linear-to-r from-sky-500 to-blue-600 px-4 py-2.5 text-xs font-bold text-white shadow-md transition-all duration-300 hover:from-white hover:to-white hover:text-[#102A4C] sm:mt-5 sm:px-5 sm:text-sm">
+                <span className="mt-4 inline-flex items-center gap-3 rounded-lg border border-white/60 px-4 py-2.5 text-xs font-bold text-white transition-all duration-300 group-hover:bg-white group-hover:text-[#073B70] sm:mt-5 sm:px-5 sm:text-sm">
                   Explore Course
                   <span>↗</span>
                 </span>
@@ -142,15 +138,16 @@ export default function Courses() {
       </div>
 
       {/* Academy Description */}
-      <div className="mx-auto mt-10 max-w-4xl rounded-2xl bg-linear-to-r from-[#08172E] via-[#102A4C] to-[#1E3A8A] px-6 py-7 text-center shadow-lg sm:mt-14 sm:px-10 sm:py-8">
+      <div className="mx-auto mt-10 max-w-4xl rounded-2xl bg-[#073B70] px-6 py-7 text-center shadow-lg sm:mt-14 sm:px-10 sm:py-8">
 
-        <p className="text-base leading-relaxed text-slate-100 sm:text-lg md:text-xl">
+        <p className="text-base leading-relaxed text-white sm:text-lg md:text-xl">
           Empowering young minds through the power of science, innovation,
           and discovery.
         </p>
+
         <p className="mt-1 text-base leading-relaxed text-slate-200 sm:text-lg md:text-xl">
-          <span className="bg-linear-to-r from-sky-300 to-cyan-200 bg-clip-text font-bold text-transparent">
-            {" "}At Rizen Science Academy,
+          <span className="font-bold text-white">
+            At Rizen Science Academy,
           </span>
           {" "}we create an engaging learning environment where curiosity
           grows, knowledge inspires, and future innovators begin their journey.
