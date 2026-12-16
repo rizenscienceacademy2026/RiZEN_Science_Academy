@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 
 const courses = [
@@ -6,7 +5,7 @@ const courses = [
     id: 1,
     name: "IIT-JEE",
     category: "ENGINEERING",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/iit-jee.png",
+    image: "/RIZEN_JEE.webp",
     details: ["Expert Faculty", "Structured Preparation", "Regular Mock Tests"],
     link: "/iit-jee",
   },
@@ -14,7 +13,7 @@ const courses = [
     id: 2,
     name: "NEET",
     category: "MEDICAL",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/neet.png",
+    image: "/RIZEN_NEET.webp",
     details: ["Experienced Mentors", "Concept-Based Learning", "Practice Sessions"],
     link: "/neet",
   },
@@ -22,7 +21,7 @@ const courses = [
     id: 3,
     name: "MHT-CET",
     category: "MAHARASHTRA",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/mhtcet.png",
+    image: "/RIZEN_MHT_CET.webp",
     details: ["Complete CET Preparation", "Exam-Oriented Learning", "Regular Tests"],
     link: "/mht-cet",
   },
@@ -30,7 +29,7 @@ const courses = [
     id: 4,
     name: "NDA",
     category: "DEFENCE",
-    image: "https://vidyadooteducation.com/wp-content/uploads/2026/04/nda.png",
+    image: "/RIZEN_NDA.webp",
     details: ["Defence Exam Guidance", "Academic Preparation", "Personality Development"],
     link: "/nda",
   },
