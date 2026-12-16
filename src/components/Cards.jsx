@@ -5,7 +5,7 @@ const courses = [
     id: 1,
     name: "IIT-JEE",
     category: "ENGINEERING",
-    image: "/RIZEN_JEE.webp",
+    image: "/RIZEN_JEE.png",
     details: ["Expert Faculty", "Structured Preparation", "Regular Mock Tests"],
     link: "/iit-jee",
   },
@@ -13,7 +13,7 @@ const courses = [
     id: 2,
     name: "NEET",
     category: "MEDICAL",
-    image: "/RIZEN_NEET.webp",
+    image: "/RIZEN_NEET.png",
     details: ["Experienced Mentors", "Concept-Based Learning", "Practice Sessions"],
     link: "/neet",
   },
@@ -21,7 +21,7 @@ const courses = [
     id: 3,
     name: "MHT-CET",
     category: "MAHARASHTRA",
-    image: "/RIZEN_MHT_CET.webp",
+    image: "/RIZEN_NDA.png",
     details: ["Complete CET Preparation", "Exam-Oriented Learning", "Regular Tests"],
     link: "/mht-cet",
   },
@@ -29,7 +29,7 @@ const courses = [
     id: 4,
     name: "NDA",
     category: "DEFENCE",
-    image: "/RIZEN_NDA.webp",
+    image: "/RIZEN_MHT_CET.png",
     details: ["Defence Exam Guidance", "Academic Preparation", "Personality Development"],
     link: "/nda",
   },
@@ -75,9 +75,6 @@ export default function Cards() {
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
 
-            {/* Gradient Overlay */}
-            <div className="absolute inset-0 bg-linear-to-t from-[#08172E] via-[#102A4C]/50 to-sky-400/10" />
-
             {/* Default Content */}
             <div className="absolute inset-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">
 
@@ -100,7 +97,7 @@ export default function Cards() {
             </div>
 
             {/* Hover Details */}
-            <div className="absolute inset-0 flex items-center justify-center bg-linear-to-br from-[#08172E]/95 via-[#102A4C]/90 to-[#1E3A8A]/85 p-5 opacity-0 backdrop-blur-sm transition-all duration-300 group-hover:opacity-100 sm:p-7">
+            <div className="absolute inset-0 flex items-center justify-center bg-slate-900/96 p-5 opacity-0 transition-opacity duration-300 group-hover:opacity-100 sm:p-7">
 
               <div className="w-full">
 
