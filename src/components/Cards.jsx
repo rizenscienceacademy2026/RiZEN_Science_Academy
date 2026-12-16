@@ -76,9 +76,6 @@ export default function Cards() {
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
 
-            {/* Default Dark Overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#06172D]/90 via-[#06172D]/20 to-transparent opacity-90 transition-opacity duration-500 group-hover:opacity-0" />
-
             {/* Default Content */}
             <div className="absolute inset-0 z-0 flex flex-col justify-end p-5 transition-opacity duration-300 group-hover:opacity-0 sm:p-7">
 
