@@ -56,12 +56,11 @@ function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-100 transition-all duration-500
-      ${
-        scrolled
-          ? "bg-linear-to-r from-white/95 via-slate-50/95 to-blue-50/95 lg:backdrop-blur-xl shadow-md border-b border-blue-200/80"
-          : "bg-linear-to-r from-white via-slate-50 to-blue-50/90 border-b border-slate-300"
-      }`}
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-500
+  ${scrolled
+          ? "bg-[#172554] shadow-xl border-b border-white/10"
+          : "bg-[#172554] border-b border-white/10"
+        }`}
     >
       <nav className="relative mx-auto max-w-360 px-5 sm:px-8 md:px-10 lg:px-14 xl:px-16">
 
@@ -83,15 +82,15 @@ function Navbar() {
             </div>
 
             <div className="block">
-              <h2 className="bg-linear-to-r from-[#0B1F3A] via-[#1E3A8A] to-sky-600 bg-clip-text text-base font-extrabold tracking-wide text-transparent sm:text-lg md:text-xl">
+              <h2 className="bg-linear-to-r from-white via-[#1E3A8A] to-sky-600 bg-clip-text text-base font-extrabold tracking-wide text-transparent sm:text-lg md:text-xl">
                 RiZEN
               </h2>
 
-              <p className="text-[8px] font-semibold tracking-[2px] text-[#1E3A8A] sm:text-[9px] md:text-[10px] md:tracking-[3px]">
+              <p className="text-[8px] font-semibold tracking-[2px] text-white sm:text-[9px] md:text-[10px] md:tracking-[3px]">
                 SCIENCE ACADEMY
               </p>
 
-              <p className="text-[7px] font-semibold tracking-wide text-gray-600 sm:text-[8px] md:text-[9px]">
+              <p className="text-[7px] font-semibold tracking-wide text-white sm:text-[8px] md:text-[9px]">
                 IIT-JEE | NEET | MHTCET
               </p>
             </div>
@@ -107,21 +106,19 @@ function Navbar() {
                 <Link
                   key={link.name}
                   to={link.href}
-                  className={`group relative py-3 text-base font-medium transition-colors duration-300 xl:text-lg ${
-                    active
-                      ? "text-[#1E3A8A] font-semibold"
-                      : "text-gray-800 hover:text-[#1E3A8A]"
-                  }`}
+                  className={`group relative py-3 text-base font-medium transition-colors duration-300 xl:text-lg ${active
+                    ? "text-white font-semibold"
+                    : "text-white hover:text-yellow-600"
+                    }`}
                 >
                   {link.name}
 
                   {/* Active Underline */}
                   <span
-                    className={`absolute bottom-0 left-0 h-0.5 bg-[#1E3A8A] transition-all duration-300 ${
-                      active
-                        ? "w-full"
-                        : "w-0 group-hover:w-full"
-                    }`}
+                    className={`absolute bottom-0 left-0 h-0.5 bg-[#1E3A8A] transition-all duration-300 ${active
+                      ? "w-full"
+                      : "w-0 group-hover:w-full"
+                      }`}
                   />
                 </Link>
               );
@@ -147,7 +144,7 @@ function Navbar() {
           {/* MOBILE MENU BUTTON */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="relative z-110 rounded-lg p-2 text-gray-900 transition hover:bg-gray-200 lg:hidden"
+            className="relative z-110 rounded-lg p-2 text-white transition hover:bg-gray-200 lg:hidden"
             aria-label="Toggle navigation"
             aria-expanded={mobileOpen}
           >
@@ -162,11 +159,10 @@ function Navbar() {
 
         {/* MOBILE NAVIGATION */}
         <div
-          className={`absolute left-0 top-full w-full overflow-hidden border-t border-gray-200 bg-[#F3F4F6] shadow-2xl transition-all duration-500 ease-in-out lg:hidden ${
-            mobileOpen
-              ? "visible max-h-125 opacity-100"
-              : "invisible max-h-0 opacity-0"
-          }`}
+          className={`absolute left-0 top-full w-full overflow-hidden border-t border-gray-200 bg-[#F3F4F6] shadow-2xl transition-all duration-500 ease-in-out lg:hidden ${mobileOpen
+            ? "visible max-h-125 opacity-100"
+            : "invisible max-h-0 opacity-0"
+            }`}
         >
           <div className="flex flex-col gap-1 px-5 pb-6 pt-4 sm:px-8">
 
@@ -179,11 +175,10 @@ function Navbar() {
                   key={link.name}
                   to={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className={`rounded-lg px-4 py-3 text-sm font-medium transition-all duration-300 sm:text-base ${
-                    active
-                      ? "bg-gray-200 text-[#1E3A8A] font-semibold"
-                      : "text-gray-800 hover:bg-gray-200/60 hover:text-[#1E3A8A]"
-                  }`}
+                  className={`rounded-lg px-4 py-3 text-sm font-medium transition-all duration-300 sm:text-base ${active
+                    ? "bg-gray-200 text-[#1E3A8A] font-semibold"
+                    : "text-gray-800 hover:bg-gray-200/60 hover:text-[#1E3A8A]"
+                    }`}
                 >
                   {link.name}
                 </Link>

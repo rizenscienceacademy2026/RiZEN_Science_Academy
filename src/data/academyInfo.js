@@ -12,8 +12,8 @@ export const ACADEMY_INFO = {
   whatsappNumber: "918087811865",
   whatsappHref:
     "https://wa.me/918087811865?text=Hello%20RiZEN%20Science%20Academy%2C%20I%20would%20like%20to%20enquire%20about%20admissions.",
-  email: "officialmail@gmail.com",
-  emailHref: "mailto:officialmail@gmail.com",
+  email: "rizenscienceacademy@gmail.com",
+  emailHref: "rizenscienceacademy@gmail.com",
   address: {
     display:
       "block no.70 ground floor NMC complex mangalwari bazar sadar nagpur 440001",
