@@ -73,7 +73,7 @@ export default function JeePage() {
             <div>
               <img
                 src="https://vidyadooteducation.com/wp-content/uploads/2026/04/Photo-09-04-26-2-08-45-PM-1-scaled-e1776862244227.jpg"
-                alt="Vidyadoot classroom"
+                alt="Rizen classroom"
                 className="w-full h-70 md:h-100 object-cover rounded-xl shadow-md"
               />
             </div>
