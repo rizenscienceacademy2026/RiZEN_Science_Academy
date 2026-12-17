@@ -97,13 +97,13 @@ export default function Cards() {
 
             </div>
 
-            {/* Deep Navy Hover Overlay */}
-            <div className="absolute inset-0 z-10 flex flex-col justify-end bg-[#073B70]/0 opacity-0 backdrop-blur-0 transition-all duration-500 ease-in-out group-hover:bg-[#073B70]/95 group-hover:opacity-100 group-hover:backdrop-blur-sm">
+            {/* Improved Hover Overlay */}
+            <div className="absolute inset-0 z-10 flex items-center bg-[#073B70]/10 p-5 opacity-0 backdrop-blur-0 transition-all duration-500 ease-in-out group-hover:bg-[#073B70]/80 group-hover:opacity-100 group-hover:backdrop-blur-[2px] sm:p-7">
 
               {/* Hover Information */}
-              <div className="translate-y-5 p-5 transition-transform duration-500 ease-in-out group-hover:translate-y-0 sm:p-7">
+              <div className="w-full translate-y-4 transition-transform duration-500 ease-out group-hover:translate-y-0">
 
-                <span className="text-[10px] font-bold tracking-[2.5px] text-slate-300 sm:text-xs">
+                <span className="text-[10px] font-bold tracking-[2.5px] text-sky-200 sm:text-xs">
                   {course.category}
                 </span>
 
@@ -111,21 +111,30 @@ export default function Cards() {
                   {course.name}
                 </h3>
 
-                <div className="my-3 h-1 w-12 rounded-full bg-white" />
+                <div className="my-3 h-1 w-12 rounded-full bg-white sm:my-4" />
 
-                <div className="space-y-2">
+                {/* Course Details */}
+                <div className="space-y-3">
                   {course.details.map((detail, index) => (
-                    <p
+                    <div
                       key={index}
-                      className="text-sm font-medium text-slate-200"
+                      className="flex items-center gap-3"
                     >
-                      {detail}
-                    </p>
+                      <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-white/40 bg-white/15 text-xs font-bold text-white">
+                        ✓
+                      </span>
+
+                      <p className="text-xs font-medium text-white/95 sm:text-sm">
+                        {detail}
+                      </p>
+                    </div>
                   ))}
                 </div>
 
-                <span className="mt-5 inline-flex items-center gap-2 rounded-md border border-white/50 px-5 py-2.5 text-sm font-bold text-white transition-all duration-300 group-hover:bg-white group-hover:text-[#073B70]">
-                  Explore Course <span>↗</span>
+                {/* Explore Button */}
+                <span className="mt-5 inline-flex items-center gap-3 rounded-lg border border-white/70 bg-white px-5 py-2.5 text-xs font-bold text-[#073B70] shadow-md transition-all duration-300 group-hover:border-white group-hover:bg-[#073B70] group-hover:text-white sm:text-sm">
+                  Explore Course
+                  <span className="text-base">↗</span>
                 </span>
 
               </div>
