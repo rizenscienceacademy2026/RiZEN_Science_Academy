@@ -55,8 +55,8 @@ export default function JeeAdvanced() {
   return (
     <main className="min-h-screen bg-linear-to-b from-slate-50 via-blue-50/50 to-slate-200 text-[#173653]">
       {/* HERO */}
-      <section className="bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] py-16 text-white md:py-20">
-        <div className="max-w-7xl mt-20 mx-auto px-5 md:px-10">
+      <section className="bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] pt-28 pb-16 text-white md:pt-36 md:pb-20">
+        <div className="mx-auto max-w-7xl px-5 md:px-10">
           <p className="text-sky-300 font-semibold text-sm tracking-wider">
             IIT ENTRANCE EXAMINATION
           </p>

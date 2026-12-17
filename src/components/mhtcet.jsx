@@ -84,9 +84,8 @@ const features = [
 export default function MhtCet() {
   return (
     <div>
-    
-      <div className="mt-15">
-      <ExamPreparationPage
+      <div>
+        <ExamPreparationPage
         exam="MHT-CET"
         subtitle="MAHARASHTRA COMMON ENTRANCE TEST"
         description="Prepare for Maharashtra's leading engineering and pharmacy entrance examination with structured subject-wise learning, extensive MCQ practice and examination-focused preparation."

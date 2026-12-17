@@ -70,7 +70,7 @@ const features = [
 export default function Nda() {
   return (
     <div>
-      <div className=" mt-15">
+      <div>
         <ExamPreparationPage
           exam="NDA"
           subtitle="NATIONAL DEFENCE ACADEMY ENTRANCE EXAMINATION"

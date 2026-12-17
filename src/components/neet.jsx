@@ -81,9 +81,8 @@ const features = [
 export default function Neet() {
   return (
     <section>
-    
-    <div className="mt-15">
-      <ExamPreparationPage
+      <div>
+        <ExamPreparationPage
         exam="NEET"
         subtitle="NATIONAL ELIGIBILITY CUM ENTRANCE TEST"
         description="Build a strong foundation in Physics, Chemistry and Biology with structured learning, regular practice and focused preparation for medical entrance examinations."

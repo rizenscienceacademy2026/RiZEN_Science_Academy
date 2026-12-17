@@ -42,8 +42,8 @@ export default function JeePage() {
   return (
     <main className="min-h-screen bg-linear-to-b from-slate-50 via-blue-50/50 to-slate-200 text-[#173653]">
       {/* HERO */}
-      <Link to="/iit-jee" className="block bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] text-white">
-        <section className="max-w-7xl mt-20 md:mt-24 mx-auto px-5 md:px-10 py-16 md:py-14 cursor-pointer">
+      <div className="bg-linear-to-br from-[#08172E] via-[#102A4C] to-[#1E3A8A] text-white">
+        <section className="mx-auto max-w-7xl px-5 pt-28 pb-16 md:px-10 md:pt-36 md:pb-16">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
             {/* LEFT: TEXT */}
             <div>
@@ -79,7 +79,7 @@ export default function JeePage() {
             </div>
           </div>
         </section>
-      </Link>
+      </div>
 
       {/* PROGRAMS */}
       <section id="programs" className="bg-slate-100 py-16 md:py-16">
