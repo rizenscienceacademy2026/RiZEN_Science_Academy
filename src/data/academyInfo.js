@@ -30,4 +30,12 @@ export const ACADEMY_INFO = {
   },
 };
 
-export const ENQUIRY_COURSES = ["JEE", "NEET", "MHT-CET", "NDA"];
+export const ENQUIRY_COURSES = [
+  "JEE MAIN",
+  "JEE ADVANCE",
+  "MHT-CET",
+  "NEET",
+  "NDA",
+  "EDUCATION 11th & 12th",
+  "OTHER",
+];

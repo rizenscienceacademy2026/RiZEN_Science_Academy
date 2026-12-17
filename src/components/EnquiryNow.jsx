@@ -1,7 +1,10 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import {
     FaArrowRight,
+    FaBookOpen,
     FaCheckCircle,
+    FaChevronDown,
     FaEnvelope,
     FaGraduationCap,
     FaMapMarkerAlt,
@@ -16,16 +19,59 @@ const INITIAL_ENQUIRY_STATE = {
     phone: "",
     email: "",
     course: "",
+    otherCourse: "",
     message: "",
 };
 
 const FIELD_CLASS =
     "w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-[15px] text-slate-800 placeholder:text-slate-400 transition-all focus:border-[#0c2e59] focus:bg-white focus:ring-2 focus:ring-amber-400/30 focus:outline-none";
 
+function resolveCourseFromQuery(rawCourse) {
+    const value = rawCourse?.trim();
+    if (!value) return { course: "", otherCourse: "" };
+
+    const normalized = value.toLowerCase();
+    if (normalized.includes("advance")) {
+        return { course: "JEE ADVANCE", otherCourse: "" };
+    }
+    if (normalized.includes("jee")) {
+        return { course: "JEE MAIN", otherCourse: "" };
+    }
+    if (normalized.includes("cet")) {
+        return { course: "MHT-CET", otherCourse: "" };
+    }
+    if (normalized.includes("neet")) {
+        return { course: "NEET", otherCourse: "" };
+    }
+    if (normalized.includes("nda")) {
+        return { course: "NDA", otherCourse: "" };
+    }
+    if (
+        normalized.includes("11") ||
+        normalized.includes("12") ||
+        normalized.includes("education")
+    ) {
+        return { course: "EDUCATION 11th & 12th", otherCourse: "" };
+    }
+    if (normalized === "other") {
+        return { course: "OTHER", otherCourse: "" };
+    }
+
+    return { course: "OTHER", otherCourse: value };
+}
+
+function getDisplayCourse(data) {
+    if (data.course === "OTHER") {
+        const customCourse = data.otherCourse?.trim();
+        return customCourse ? `OTHER (${customCourse})` : "OTHER";
+    }
+    return data.course;
+}
+
 function buildCourseEnquiryText(data) {
     return [
         `Hello ${ACADEMY_INFO.name},`,
-        `Course Enquiry: ${data.course}`,
+        `Course Enquiry: ${getDisplayCourse(data)}`,
         `Name: ${data.name.trim()}`,
         `Phone: ${data.phone.trim()}`,
         `Email: ${data.email.trim()}`,
@@ -34,12 +80,22 @@ function buildCourseEnquiryText(data) {
 }
 
 function EnquiryNow() {
-    const [formData, setFormData] = useState(INITIAL_ENQUIRY_STATE);
+    const [searchParams] = useSearchParams();
+    const otherInputRef = useRef(null);
+
+    const [formData, setFormData] = useState(() => ({
+        ...INITIAL_ENQUIRY_STATE,
+        ...resolveCourseFromQuery(searchParams.get("course")),
+    }));
+    const [otherError, setOtherError] = useState("");
     const [lastSubmitted, setLastSubmitted] = useState(null);
 
     const handleChange = (event) => {
         const { name, value } = event.target;
         setFormData((prev) => ({ ...prev, [name]: value }));
+        if (name === "otherCourse" && otherError) {
+            setOtherError("");
+        }
     };
 
     const validateEnquiry = () => {
@@ -59,17 +115,41 @@ function EnquiryNow() {
             return false;
         }
 
+        if (formData.course === "OTHER" && !formData.otherCourse.trim()) {
+            const errorMsg =
+                "Please specify what you need in the OTHER box before submitting.";
+            setOtherError(errorMsg);
+            window.alert(errorMsg);
+            otherInputRef.current?.focus();
+            return false;
+        }
+
         return true;
+    };
+
+    const handleCourseSelect = (selectedCourse) => {
+        setFormData((prev) => ({
+            ...prev,
+            course: selectedCourse,
+            otherCourse: selectedCourse === "OTHER" ? prev.otherCourse : "",
+        }));
+        setOtherError("");
+
+        if (selectedCourse === "OTHER") {
+            requestAnimationFrame(() => otherInputRef.current?.focus());
+        }
     };
 
     const handleSubmit = (event) => {
         event.preventDefault();
         if (!validateEnquiry()) return;
 
-        setLastSubmitted({ ...formData });
+        const submittedData = { ...formData };
+        setLastSubmitted(submittedData);
+        setOtherError("");
 
         window.alert(
-            `Enquiry submitted for ${formData.course}! We will call you back shortly.`
+            `Enquiry submitted for ${getDisplayCourse(submittedData)}! We will call you back shortly.`
         );
 
         setFormData(INITIAL_ENQUIRY_STATE);
@@ -95,7 +175,7 @@ function EnquiryNow() {
 
     const submittedMailtoHref = lastSubmitted
         ? `mailto:${ACADEMY_INFO.email}?subject=${encodeURIComponent(
-            `${lastSubmitted.course} Admission Enquiry - ${lastSubmitted.name.trim()}`
+            `${getDisplayCourse(lastSubmitted)} Admission Enquiry - ${lastSubmitted.name.trim()}`
         )}&body=${encodeURIComponent(buildCourseEnquiryText(lastSubmitted))}`
         : ACADEMY_INFO.emailHref;
 
@@ -144,12 +224,7 @@ function EnquiryNow() {
                                     <button
                                         key={course}
                                         type="button"
-                                        onClick={() =>
-                                            setFormData((prev) => ({
-                                                ...prev,
-                                                course,
-                                            }))
-                                        }
+                                        onClick={() => handleCourseSelect(course)}
                                         aria-pressed={isSelected}
                                         className={`cursor-pointer rounded-full border px-4 py-1.5 text-xs font-bold tracking-wide transition-all ${
                                             isSelected
@@ -252,30 +327,91 @@ function EnquiryNow() {
                                     <span className="text-red-500">*</span>
                                 </label>
 
-                                <select
-                                    id="enquiry-course"
-                                    name="course"
-                                    value={formData.course}
-                                    onChange={(event) =>
-                                        setFormData((prev) => ({
-                                            ...prev,
-                                            course: event.target.value,
-                                        }))
-                                    }
-                                    className={FIELD_CLASS}
-                                    aria-labelledby="enquiry-course-label"
-                                >
-                                    <option value="">
-                                        Select Course Interested In
-                                    </option>
+                                <div className="relative">
+                                    <FaBookOpen
+                                        className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[#082246]/60"
+                                        aria-hidden="true"
+                                    />
 
-                                    {ENQUIRY_COURSES.map((course) => (
-                                        <option key={course} value={course}>
-                                            {course}
+                                    <select
+                                        id="enquiry-course"
+                                        name="course"
+                                        required
+                                        value={formData.course}
+                                        onChange={(event) =>
+                                            handleCourseSelect(event.target.value)
+                                        }
+                                        className={`${FIELD_CLASS} cursor-pointer appearance-none pr-10 pl-10 ${
+                                            !formData.course
+                                                ? "text-slate-400"
+                                                : "font-semibold text-[#082246]"
+                                        }`}
+                                        aria-labelledby="enquiry-course-label"
+                                    >
+                                        <option value="">
+                                            Select Course Interested In
                                         </option>
-                                    ))}
-                                </select>
+
+                                        {ENQUIRY_COURSES.map((course) => (
+                                            <option
+                                                key={course}
+                                                value={course}
+                                                className="text-slate-800"
+                                            >
+                                                {course}
+                                            </option>
+                                        ))}
+                                    </select>
+
+                                    <FaChevronDown
+                                        className="pointer-events-none absolute top-1/2 right-3.5 h-3.5 w-3.5 -translate-y-1/2 text-slate-500"
+                                        aria-hidden="true"
+                                    />
+                                </div>
                             </div>
+
+                            {/* Other Course Input */}
+                            {formData.course === "OTHER" && (
+                                <div className="sm:col-span-2 rounded-2xl border border-amber-300/90 bg-linear-to-br from-amber-50/80 to-slate-50 p-4 shadow-xs">
+                                    <div className="mb-2 flex items-center justify-between gap-2">
+                                        <label
+                                            htmlFor="enquiry-other-course"
+                                            className="text-sm font-semibold text-[#082246]"
+                                        >
+                                            Specify About &ldquo;OTHER&rdquo;{" "}
+                                            <span className="text-red-500">*</span>
+                                        </label>
+
+                                        <span className="rounded-full bg-amber-200/70 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#082246]">
+                                            Required
+                                        </span>
+                                    </div>
+
+                                    <input
+                                        ref={otherInputRef}
+                                        id="enquiry-other-course"
+                                        name="otherCourse"
+                                        type="text"
+                                        required
+                                        aria-required="true"
+                                        placeholder="Write what course or requirement you are looking for..."
+                                        value={formData.otherCourse}
+                                        onChange={handleChange}
+                                        aria-invalid={Boolean(otherError)}
+                                        className={`${FIELD_CLASS} bg-white ${
+                                            otherError
+                                                ? "border-red-400 focus:border-red-500 focus:ring-red-400/30"
+                                                : ""
+                                        }`}
+                                    />
+
+                                    {otherError && (
+                                        <p className="mt-1.5 text-xs font-medium text-red-600">
+                                            {otherError}
+                                        </p>
+                                    )}
+                                </div>
+                            )}
 
                         </div>
 
@@ -314,7 +450,7 @@ function EnquiryNow() {
 
                                     <span>
                                         Thank you, {lastSubmitted.name}! Your enquiry for{" "}
-                                        <strong>{lastSubmitted.course}</strong> has been
+                                        <strong>{getDisplayCourse(lastSubmitted)}</strong> has been
                                         received.
                                     </span>
                                 </div>
