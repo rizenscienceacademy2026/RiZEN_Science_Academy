@@ -22,19 +22,16 @@ const subjects = [
     name: "Physics",
     image:
       "https://media.istockphoto.com/id/936903524/vector/blackboard-inscribed-with-scientific-formulas-and-calculations-in-physics-and-mathematics-can.jpg?s=612x612&w=0&k=20&c=sRLsJbHUVOYvZ_M16hti4fF9NM0RysfjAPUQrCJ8o4U=",
-    link: "/physics",
   },
   {
     name: "Chemistry",
     image:
       "https://img.magnific.com/free-vector/chalkboard-background-with-chemistry-information_23-2148159091.jpg?semt=ais_hybrid&w=740&q=80",
-    link: "/chemistry",
   },
   {
     name: "Maths",
     image:
       "https://media.istockphoto.com/id/2201804138/photo/algebra-mathematic-formula-written-on-chalkboard.jpg?s=612x612&w=0&k=20&c=ciYNt3I3UuzeMwfvGo0qf-Ggmfgb8C4EytgU3LKsUpI=",
-    link: "/maths",
   },
 ];
 
@@ -135,10 +132,9 @@ export default function JeePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {subjects.map((subject) => (
-              <Link
-                to={subject.link}
+              <div
                 key={subject.name}
-                className="group relative block h-64 md:h-80 overflow-hidden rounded-xl cursor-pointer"
+                className="group relative h-64 md:h-80 overflow-hidden rounded-xl"
               >
                 {/* IMAGE */}
                 <img
@@ -158,7 +154,7 @@ export default function JeePage() {
 
                   <div className="w-10 h-1 bg-[#F58220] mt-3 rounded-full" />
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>
